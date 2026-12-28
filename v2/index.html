@@ -1,219 +1,309 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-spots=".hero,#full,#reel">
 <head>
 <meta charset="utf-8">
 <title>Mohamed Kenawy</title>
-<meta name="claude:search" content="Portfolio of Mohamed Kenawy, a gaming video editor, in English. Raw footage plays until the visitor presses a big brown ENTER key, then it breaks into pixels and becomes the finished intro. Under each video is an edit timeline drawn from its real sound, voice on one track and effects on the other. Three intros, a 25 second showreel, how we work, and WhatsApp, Instagram and email.">
-<meta name="description" content="Mohamed Kenawy, gaming video editor. Hit ENTER and watch raw footage turn into an intro.">
+<meta name="claude:search" content="Portfolio of Mohamed Kenawy, who edits full gaming videos. The raw recording fills the screen until the visitor presses ENTER, then the whole screen turns into the edit. Below it an edit timeline with voice and effects tracks switches between three intros. Then full-video editing, a showreel, how we work, and WhatsApp, Instagram and email.">
+<meta name="description" content="Mohamed Kenawy edits full gaming videos, from the first second to the last. Hit ENTER and watch raw footage turn into the edit.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#e6dac5">
+<meta name="theme-color" content="#15110d">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mohamed Kenawy | Gaming video editor">
-<meta property="og:description" content="Hit ENTER and watch raw footage turn into an intro.">
+<meta property="og:description" content="I edit full gaming videos, from the first second to the last. Hit ENTER to see raw footage turn into the edit.">
 <meta property="og:url" content="https://mohamedkenawy55-pixel.github.io/v2/">
 <meta property="og:image" content="https://mohamedkenawy55-pixel.github.io/v2/share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa:wght@600;700;800&family=IBM+Plex+Sans:wght@400;600&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Handjet:wght@700&text=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Handjet:wght@700&text=ENTR&display=swap">
 <style>
-:root{color-scheme:light;--ink:#15110d;--beige:#e6dac5;--tan:#b99a72;--sand:#d3c0a0;--walnut:#4a3020;--amber:#d79a4c;--light:#f7f0e3;--head:Changa,"Arial Black",Tahoma,sans-serif;--pix:Handjet,Changa,Tahoma,sans-serif;--body:"IBM Plex Sans",Tahoma,sans-serif;--gut:max(4vw,16px)}
+:root{color-scheme:light;--ink:#15110d;--beige:#e6dac5;--light:#f7f0e3;--walnut:#4a3020;--amber:#d79a4c;--gut:clamp(16px,3.4vw,56px);--pix:Handjet,Archivo,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--beige);color:var(--ink);font:400 18px/1.65 var(--body);overflow-x:clip}
-h1,h2{font-family:var(--head);font-weight:800;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
-h1{font-size:clamp(37px,4.15vw,62px)}
-p{margin:0;max-width:46ch;text-wrap:pretty}a{color:inherit}bdi{unicode-bidi:isolate}
-.in{max-width:1280px;margin-inline:auto}
-section,header,footer{padding-inline:var(--gut)}
-.skip{position:absolute;inset-inline-start:var(--gut);top:-80px;z-index:9;padding:8px 18px;background:var(--ink);color:#fff}.skip:focus{top:8px}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;padding-block:12px}
-nav b{font:800 24px/1.1 var(--head);margin-right:auto}
-nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;box-shadow:inset 0 0 0 var(--ink);transition:box-shadow .12s}
-nav a:hover{box-shadow:inset 0 -5px 0 -1px var(--ink)}
-
-/* keys: a deep base with a lighter top face, like the wall in the intro. Only things you can press are keys. */
-.k{--c:#a58a66;--f:#c9b18d;--d:#6d5538;--t:var(--ink);--h:6px;display:inline-block;padding:3px 5px 10px;border:0;border-radius:9px;background:var(--c);box-shadow:0 var(--h) 0 var(--d),0 calc(var(--h) + 4px) 0 rgba(21,17,13,.2);color:var(--t);font:700 19px/1.2 var(--head);text-decoration:none;cursor:pointer;transition:transform .07s,box-shadow .07s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.k>span{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;height:100%;padding:0 16px;border-radius:6px;background:var(--f)}
-/* a finger resting on the key takes up the slack; pressing sends it all the way down */
-@media(hover:hover){.k:hover{transform:translateY(2px);box-shadow:0 calc(var(--h) - 2px) 0 var(--d),0 calc(var(--h) + 2px) 0 rgba(21,17,13,.2)}}
-.k:active,.k.down{transform:translateY(var(--h));box-shadow:0 0 0 var(--d),0 3px 0 rgba(21,17,13,.2)}
-.k bdi.e{font:700 1.4em/1 var(--pix)}
-.go{--c:#4e301b;--f:#6b4529;--d:#26150a;--t:#fbf4e7}
-.lite{--c:#d8c8ad;--f:#f7f0e3;--d:#8a7150;--t:#15110d}
-.lite[aria-pressed=true]{--c:#b87c33;--f:#e0a85e;--d:#75490f}
-:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
-.word{vertical-align:.02em;font:700 .76em/1 var(--pix);padding:.05em .1em .2em;border-radius:.2em;--h:.12em;box-shadow:0 .12em 0 var(--d)}
-.word>span{min-height:0;padding:.1em .32em .14em;border-radius:.14em}
-
-.shot{position:relative}
-.scr{position:relative;aspect-ratio:16/9;border:9px solid var(--ink);border-radius:12px;background:var(--ink);overflow:hidden;direction:ltr;touch-action:pan-y;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
-.scr video{position:absolute;width:2px;height:2px;opacity:0;pointer-events:none}
-.scr canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.bar{position:absolute;inset-block:0;width:5px;margin-left:-2.5px;background:#fff;pointer-events:none;display:none}
-.bar::after{content:"";position:absolute;top:50%;left:50%;width:22px;height:44px;margin:-22px 0 0 -11px;border-radius:5px;background:#fff;box-shadow:inset 0 0 0 7px #fff,inset 0 0 0 11px var(--ink)}
-.now{position:absolute;top:14px;left:14px;padding:3px 14px 4px;border-radius:7px;background:#fff;font:700 18px/1.5 var(--head);pointer-events:none}
-.fin .now{background:var(--amber)}
-.fx{position:absolute;inset:-14%;width:128%;height:128%;pointer-events:none;z-index:3}
-.obj{position:absolute;z-index:2;height:auto;pointer-events:none;transform:scale(0);transition:transform .16s ease-in}
-.fin .obj{transform:scale(1) rotate(var(--r,0deg));transition:transform .55s cubic-bezier(.3,1.9,.5,1) var(--w,0s)}
-.hit .scr{animation:hit .34s linear}
-@keyframes hit{15%{transform:translate(-9px,7px) rotate(-.5deg)}35%{transform:translate(8px,-6px) rotate(.4deg)}55%{transform:translate(-5px,-3px)}78%{transform:translate(3px,2px)}}
+body{margin:0;background:var(--beige);color:var(--ink);font:400 18px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2{margin:0;font-weight:800;font-stretch:125%;line-height:.98;letter-spacing:-.035em;text-wrap:balance}
+p{margin:0;text-wrap:pretty}a{color:inherit}button{font:inherit;color:inherit}
+section,footer{padding-inline:var(--gut)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.skip{position:absolute;left:var(--gut);top:-80px;z-index:9;padding:8px 18px;background:var(--light)}.skip:focus{top:8px}
 .vh{position:absolute;width:1px;height:1px;margin:0;opacity:0;pointer-events:none}
-.shot:has(.vh:focus-visible) .scr{outline:4px solid var(--ink);outline-offset:4px}
 
-.deck{display:flex;flex-wrap:wrap;gap:16px 12px;margin-top:20px;align-items:stretch}
-.deck .go{flex:1.6 1 250px;font-size:22px}.deck .go>span{min-height:62px}
-.deck .lite{flex:1 1 110px}
-.space{flex:2.2 1 240px;position:relative;cursor:ew-resize}
-.space:active,.space:hover{transform:none;box-shadow:0 7px 0 var(--d),0 11px 0 rgba(21,17,13,.2)}
-.space>span{justify-content:space-between;direction:ltr;min-height:62px;padding:0 38px;color:var(--ink);background:#d9c6a5}
-.space input,.trk input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;direction:ltr;touch-action:pan-y}
-.space i{position:absolute;top:7px;bottom:14px;width:16px;margin-left:-8px;border-radius:5px;background:var(--ink);pointer-events:none}
-.space:focus-within,.trk:focus-within{outline:4px solid var(--ink);outline-offset:4px}
+/* keys: only things you press */
+.k{--c:#d8c8ad;--f:var(--light);--d:#8a7150;--t:var(--ink);--h:6px;display:inline-block;padding:3px 5px 10px;border:0;border-radius:9px;background:var(--c);box-shadow:0 var(--h) 0 var(--d);color:var(--t);font-weight:700;font-size:17px;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .07s,box-shadow .07s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.k>span{display:flex;align-items:center;justify-content:center;gap:12px;min-height:46px;height:100%;padding:0 18px;border-radius:6px;background:var(--f)}
+@media(hover:hover){.k:hover{transform:translateY(2px);box-shadow:0 calc(var(--h) - 2px) 0 var(--d)}}
+.k:active,.k.down{transform:translateY(var(--h));box-shadow:0 0 0 var(--d)}
+.go{--c:#5a381f;--f:#7a5031;--d:#25140a;--t:#fff8ec;--h:9px}
 
-/* the edit timeline: two tracks drawn from the clip's own sound, the voice above, the effects below */
-.cut{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 12px}
-.lanes{display:grid;grid-template-rows:1fr 1fr;align-items:center;font:600 13px/1 var(--body)}
-.trk{position:relative;height:66px;border-radius:7px;background:var(--ink)}
+/* the first screen is the video. ENTER changes all of it */
+.hero{position:relative;padding:0;background:var(--ink);color:var(--light);display:grid;grid-template-rows:minmax(0,1fr) auto;height:min(100svh,56.25vw + 150px);min-height:600px}
+nav{position:absolute;inset:0 0 auto;z-index:3;display:flex;align-items:center;gap:clamp(16px,2.4vw,34px);padding:10px var(--gut);font-weight:600}
+nav b,nav a{white-space:nowrap}nav b{margin-right:auto;font-weight:800;font-stretch:125%;letter-spacing:-.02em;font-size:19px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.stage{grid-area:1/1;position:relative;overflow:hidden;container-type:size;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.fit{position:absolute;left:50%;top:0;width:max(100cqw,177.8cqh);aspect-ratio:16/9;translate:-50% 0;overflow:hidden}
+/* one file holds both versions, raw above and edited below; the browser only has to slide it, not redraw it */
+.fit img,.fit video{position:absolute;left:0;top:0;width:100%;height:200%;object-fit:fill;display:block}
+.edit .fit img,.edit .fit video{transform:translateY(-50%)}
+.fit canvas{position:absolute;inset:0;width:100%;height:100%;visibility:hidden}
+.bar{position:absolute;inset-block:0;left:0;width:4px;margin-left:-2px;background:#fff;display:none;pointer-events:none}
+.bar::after{content:"";position:absolute;top:45%;left:50%;width:20px;height:46px;margin-left:-10px;border-radius:4px;background:#fff}
+.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(12,8,5,.62),transparent 17%),linear-gradient(to top,rgba(12,8,5,.82),rgba(12,8,5,.28) 38%,transparent 60%);transition:opacity .35s}
+.edit .shade{opacity:.5}
+.talk,.press{grid-area:1/1;z-index:2;align-self:end;padding:0 var(--gut) 30px}
+.talk{pointer-events:none;transition:opacity .3s,transform .45s cubic-bezier(.2,.8,.2,1)}
+h1{font-size:clamp(44px,min(7.3vw,11.5svh),132px)}h1 span{display:block}
+.talk p{margin-top:16px;font-size:clamp(17px,1.45vw,22px);font-weight:500}
+.press{justify-self:end;display:grid;gap:14px;width:min(330px,34vw)}
+#enter{border-radius:13px;padding:5px 7px 15px}#enter>span{flex-direction:column;gap:2px;min-height:112px;border-radius:9px;font-size:18px}
+#enter i{font:700 58px/1 var(--pix)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair[hidden]{display:none}
+#snd[aria-pressed=true]{--c:#b87c33;--f:#e6b06a;--d:#75490f}
+
+/* the dock: which video, and its timeline drawn from the clip's own sound */
+.dock{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,2.4vw,40px);align-items:center;padding:14px var(--gut) 12px;background:var(--ink)}
+.works{display:flex;gap:10px}
+.works button{width:clamp(96px,9.4vw,146px);padding:0;border:0;background:none;text-align:left;font-weight:600;font-size:14px;line-height:1.3;cursor:pointer;opacity:.62;transition:opacity .15s;-webkit-tap-highlight-color:transparent}
+.works button:hover,.works button[aria-pressed=true]{opacity:1}
+.works i{display:block;aspect-ratio:16/9;margin-bottom:6px;border-radius:4px;background:#000 0 100%/100% 200%}
+.works button[aria-pressed=true] i{box-shadow:0 0 0 2px var(--ink),0 0 0 5px var(--amber)}
+.cut{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px}
+.lanes{display:grid;grid-template-rows:1fr 1fr;align-items:center;font-weight:600;font-size:13px;line-height:1}
+.trk{position:relative;height:62px;background:#241c14;border-radius:4px;overflow:hidden}
 .trk canvas{position:absolute;inset:0;width:100%;height:100%}
-.cues{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 20px;margin-top:4px}
-.cues button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;color:inherit;font:700 16px/1.3 var(--head);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.cues button::before{content:"";width:11px;height:11px;background:var(--ink);transition:transform .12s}
-.cues button:hover::before{transform:scale(1.35)}
-.cues button.on::before{background:var(--amber);box-shadow:0 0 0 3px var(--ink)}
-.cues button span{border-bottom:3px solid transparent}.cues button:hover span{border-color:currentColor}
+.trk b,.trk u{position:absolute;inset-block:0;left:0;width:100%;will-change:transform;pointer-events:none}
+.trk b{background:rgba(21,17,13,.5);transform-origin:100% 0}.trk u::before{content:"";position:absolute;inset-block:0;left:0;width:3px;background:#fff}
+.trk input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.trk:focus-within{outline:3px solid var(--amber);outline-offset:3px}
+.cues{grid-column:2;position:relative;display:flex;flex-wrap:wrap;gap:0 24px}
+.cues button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0;border:0;background:none;font-weight:600;font-size:15px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cues button::before{content:"";width:9px;height:9px;background:var(--light)}.cues button.on::before{background:var(--amber);box-shadow:0 0 0 3px rgba(215,154,76,.35)}
+.cues button:hover{text-decoration:underline;text-underline-offset:5px}
 
-.hero{padding-block:clamp(8px,2vw,28px) clamp(40px,5vw,72px)}.hero,.two,.three{overflow-x:clip}
-.hero .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,3vw,48px);align-items:center}
-.hero .txt{display:grid;gap:18px}
-.ln{display:block;white-space:nowrap}.ln:first-child{margin-bottom:.14em}
+/* the whole video, drawn to make the point: the intro is the thin slice at the start */
+.full{padding-block:clamp(72px,10vw,168px) clamp(64px,8vw,132px);overflow-x:clip}
+.full h2{font-size:clamp(46px,9.4vw,172px)}
+.full .t{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:34px clamp(30px,6vw,110px);align-items:end}
+.full .t div{display:grid;gap:18px;justify-items:start;font-size:clamp(18px,1.5vw,22px);line-height:1.5}
+.long{position:relative;margin:clamp(44px,6vw,92px) calc(var(--gut)*-1) 0;padding-left:var(--gut)}
+.long svg{display:block;width:100%;height:clamp(150px,17vw,270px)}
+.long .tag{display:flex;gap:0;margin-bottom:12px;font-weight:700;font-size:clamp(15px,1.3vw,19px)}.long .tag span:first-child{width:clamp(92px,11%,170px);color:#7a4a1c}
+.long u{position:absolute;bottom:-14px;top:30px;left:var(--gut);width:4px;background:var(--ink)}.long u::before{content:"";position:absolute;top:-2px;left:-8px;border:10px solid transparent;border-top:14px solid var(--ink)}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.long u{animation:run linear both;animation-timeline:view();animation-range:cover 18% cover 82%}@keyframes run{to{left:calc(100% - 6px)}}}}
 
-/* 1. the crown lands on its own word; ENTER is the tall one from the number pad */
-.two{background:var(--tan);padding-block:clamp(48px,4.6vw,68px) clamp(48px,5vw,76px)}
-.two .in{max-width:min(1280px,calc((100svh - 150px)*1.78 + 190px))}
-.two .t{display:grid;grid-template-columns:auto minmax(0,38ch);justify-content:space-between;align-items:end;gap:18px 40px;margin-bottom:26px}
-.two h2{font-size:clamp(42px,7vw,100px);line-height:1.02;padding-top:.22em}
-.two h2 i{position:relative;font-style:normal}
-.two h2 .obj{width:.98em;left:.62em;top:-.02em;--r:7deg;transform-origin:50% 100%}
-.side{display:grid;grid-template-columns:minmax(0,1fr) 164px;gap:20px 20px}
-.side .deck{flex-direction:column;flex-wrap:nowrap;margin:0;padding-bottom:9px}
-.side .deck .go{flex:1;font-size:21px}.side .deck .go>span{flex-direction:column;gap:14px;text-align:center}.side .deck .go .e{font-size:46px}
-.side .deck .lite{flex:none}
-.hint{margin-top:14px;font-weight:600}
+.reel{padding:0;background:var(--ink);color:var(--light)}
+.film{position:relative;aspect-ratio:16/9;max-height:100svh;width:100%;overflow:hidden}.film video{display:block;width:100%;height:100%;object-fit:cover;background:#000}.film video[controls]{object-fit:contain}
+.film .over{position:absolute;inset:auto 0 0;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px;padding:120px var(--gut) clamp(22px,3.4vw,52px);background:linear-gradient(to top,rgba(12,8,5,.8),transparent)}
+.film h2{font-size:clamp(44px,9.4vw,172px)}.film p{margin-top:10px;font-weight:500}.film .k>span{min-height:66px;padding:0 30px;font-size:20px}
+.film.on .over{display:none}
 
-/* 2. the frame is knocked off level, and the band under it breaks like the shell */
-.three{position:relative;background:var(--sand);padding-block:clamp(56px,6vw,88px) clamp(104px,9.5vw,140px)}
-.three .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(26px,4.4vw,72px);align-items:start}
-.three .txt{display:grid;gap:18px;padding-top:clamp(0px,3vw,46px)}
-.three h2{font-size:clamp(38px,4.7vw,68px)}
-.three .shot{rotate:-1.6deg}.three .deck{margin-top:28px}.three .deck .go{flex-basis:230px}
-.three .cut{margin-top:24px}
-.three>.obj{width:clamp(84px,8.4vw,124px);left:max(9vw,calc(50% - 560px));bottom:6px;--r:16deg;transform-origin:50% 100%}
+.how{background:var(--walnut);color:var(--light);padding-block:clamp(64px,8vw,128px)}
+.how h2{font-size:clamp(36px,5vw,84px)}
+ol{list-style:none;margin:clamp(30px,4vw,60px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,44px)}
+li img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:4px}
+li b{display:block;margin:20px 0 6px;font-weight:800;font-stretch:125%;font-size:clamp(25px,2.3vw,36px);letter-spacing:-.02em;line-height:1.1}li p{max-width:34ch}
 
-.reel{position:relative;background:var(--ink);color:#fff;padding-block:clamp(34px,4vw,60px) clamp(60px,7vw,104px)}
-.reel::before{content:"";position:absolute;inset-inline:0;bottom:calc(100% - 1px);height:clamp(30px,4.4vw,64px);background:var(--ink);clip-path:polygon(0 70%,3% 42%,4.2% 80%,8% 22%,9% 55%,12.5% 40%,14% 88%,19% 6%,20.2% 48%,23% 34%,25.5% 78%,30% 50%,31% 84%,36.5% 14%,37.4% 60%,41% 44%,42.6% 92%,48% 0,49.2% 40%,52% 28%,54.5% 82%,58% 58%,59.4% 90%,65% 18%,66% 52%,69.5% 38%,71.6% 86%,76% 30%,77.2% 70%,80% 54%,82% 94%,87.5% 8%,88.6% 46%,92% 32%,94.4% 80%,97% 50%,100% 76%,100% 100%,0 100%)}
-.reel :focus-visible{outline-color:var(--amber)}
-.reel .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 26px;margin-bottom:20px}
-.reel h2{font-size:clamp(42px,5.8vw,84px)}
-.film{position:relative}.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#000}
-.film .k{position:absolute;right:clamp(14px,2.6vw,36px);bottom:clamp(22px,3.4vw,46px);font-size:clamp(19px,2vw,26px)}.film .k>span{min-height:clamp(50px,5.4vw,70px);padding:0 clamp(18px,2.4vw,34px)}
-
-/* three shots cut together on one strip, the middle one longest because that is where the work is */
-.how{background:var(--walnut);color:var(--light);padding-block:clamp(48px,5vw,72px) clamp(56px,6vw,88px)}
-.how h2{font-size:clamp(32px,3.4vw,46px)}
-ol{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:4fr 7fr 4fr}
-li img{display:block;width:100%;height:clamp(190px,21vw,290px);object-fit:cover;border:solid var(--ink);border-width:9px 3px}
-li:first-child img{border-left-width:9px;border-radius:12px 0 0 12px}li:last-child img{border-right-width:9px;border-radius:0 12px 12px 0}
-li>div{padding:16px 28px 0 12px}
-li b{display:block;font:800 26px/1.4 var(--head)}
-
-.end{padding-block:clamp(56px,7vw,104px) clamp(60px,7vw,96px)}
-.end .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:34px clamp(30px,6vw,96px);align-items:center}
-.end .say{display:grid;gap:16px}
-.end h2{font-size:clamp(40px,5.2vw,76px)}
-#call{display:grid;gap:20px}
-#call .k{padding:4px 6px 12px;border-radius:14px;text-align:start}
-#call .k>span{justify-content:flex-start;gap:16px;padding:14px 18px;border-radius:10px}
+.end{padding-block:clamp(72px,9vw,150px) clamp(60px,7vw,110px)}
+.end h2{font-size:clamp(50px,11.6vw,214px)}
+.end .low{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:34px clamp(30px,5vw,90px);margin-top:clamp(32px,4.4vw,70px);align-items:start}
+.end .low p{font-size:clamp(18px,1.5vw,22px);line-height:1.5}
+#call{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px 16px}
+#call .k{grid-column:span 2;padding:4px 6px 12px;border-radius:12px}#call .wa{grid-column:1/-1}#call .ig,#call .mail{grid-column:span 3}
+#call .k>span{justify-content:flex-start;gap:16px;padding:14px 16px;border-radius:8px}
 #call svg{flex:none;width:54px;height:54px;padding:9px;border-radius:6px;background:#000;fill:#fff}
-#call em{display:block;font:700 20px/1.4 var(--head)}#call small{display:block;font:600 15px/1.5 var(--body);overflow-wrap:anywhere}
-#call .wa>span{gap:26px;padding:30px 28px}#call .wa svg{width:112px;height:112px;padding:16px;border-radius:10px}#call .wa em{font-size:36px;line-height:1.25}#call .wa small{font-size:20px}
-#call .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}
-#call #copy{padding:3px 5px 11px;font-size:16px}#copy>span{justify-content:center!important;padding:0 14px!important;min-width:92px}
-footer{background:var(--ink);color:#fff;padding-block:22px;font-size:15px}
-footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 30px}
+#call em{display:block;font-style:normal;font-weight:800;font-stretch:112%;font-size:19px;line-height:1.35}#call small{display:block;font-size:15px;font-weight:500;line-height:1.4;overflow-wrap:anywhere}
+#call .wa svg{width:104px;height:104px;padding:15px;border-radius:9px}#call .wa em{font-size:clamp(28px,3vw,44px);line-height:1.15}#call .wa small{font-size:20px}
+#call #copy{grid-column:4/-1;padding:3px 5px 9px;font-size:15px}#copy>span{justify-content:center!important;min-height:40px;padding:0 14px!important}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 30px;padding-block:22px;background:var(--ink);color:var(--light);font-size:15px}
 
-@media(min-width:901px){.hero .deck{display:grid;grid-template-columns:1.7fr 1.4fr .7fr .7fr}}
-@media(min-width:901px) and (max-width:1100px){.hero .deck{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){
-/* on a phone the picture comes straight after the headline, the reading comes after it */
-.hero .top{grid-template-columns:minmax(0,1fr);gap:18px}.hero .txt{display:contents}.stage{order:1}.hero .cut{order:2}.hero .txt p{order:3}
-.two .in{max-width:none}.two .t{grid-template-columns:minmax(0,1fr)}
-.three .in{grid-template-columns:minmax(0,1fr)}.three .txt{padding:0}.three{padding-bottom:190px}.three>.obj{left:auto;right:12vw;width:108px}
-.end .in{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){
-.side{grid-template-columns:minmax(0,1fr);gap:18px}.side .deck{flex-direction:row;flex-wrap:wrap}.side .deck .go{flex:1 1 100%}.side .deck .go>span{flex-direction:row;gap:10px}.side .deck .go .e{font-size:1.4em}.side .deck .lite{flex:1 1 110px}
-ol{grid-template-columns:minmax(0,1fr);gap:18px}li{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);align-items:center;gap:16px}
-li img,li:first-child img,li:last-child img{height:auto;aspect-ratio:4/3;border-width:6px;border-radius:12px}li>div{padding:0}li p{font-size:16px;line-height:1.65}li b{font-size:23px}}
-@media(max-width:600px){nav{gap:0 16px;font-size:15px;padding-block:8px}nav b{font-size:20px}nav a:nth-of-type(2){display:none}
-.hero{padding-top:0}.scr{border-width:6px;border-radius:13px}.now{top:8px;left:8px;font-size:14px;padding:2px 10px}
-.deck{margin-top:16px;gap:16px 10px}.side .deck{margin-top:0}.deck .go,.three .deck .go,.space{flex-basis:100%}.deck .go>span{min-height:58px}.space>span{min-height:50px}
-.lanes{font-size:12px}.cut{gap:0 8px}.cues{gap:0 18px}
-.film video{border-radius:13px}
-#call .wa>span{gap:18px;padding:20px 16px}#call .wa svg{width:84px;height:84px;padding:12px}#call .wa em{font-size:30px}#call .wa small{font-size:17px}#call .k>span{gap:12px;padding-inline:12px}#call .row{grid-template-columns:minmax(0,1fr);gap:20px}#call .row small{font-size:min(15px,4vw);white-space:nowrap}#call svg{width:48px;height:48px;padding:8px}#copy>span{min-height:44px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hit .scr{animation:none}.obj,.fin .obj,.k,.cues button::before{transition:none}}
+@media(max-width:1100px) and (min-width:801px){.works button span{display:none}.works button{width:84px}}
+@media(max-width:800px){
+/* on a phone: headline, the whole picture, the key under the thumb */
+.hero{display:block;height:auto;min-height:0;padding-bottom:22px}
+nav{position:static;padding-block:6px;gap:min(18px,4vw);font-size:min(16px,4.2vw)}nav b{font-size:min(18px,4.6vw)}nav a:nth-of-type(2){display:none}
+.talk{padding:14px var(--gut) 20px}h1{font-size:clamp(40px,12.6vw,92px)}.talk p{margin-top:12px;min-height:3.2em}
+.stage{aspect-ratio:16/9;width:100%}.shade{display:none}
+.press{width:auto;justify-self:stretch;padding:18px var(--gut) 0;gap:18px}#enter{order:-1}#enter>span{min-height:92px}#enter i{font-size:50px}
+.dock{grid-template-columns:minmax(0,1fr);gap:18px;padding:26px var(--gut) 0}.dock .cut{order:-1}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.works button{width:auto}
+.lanes{font-size:12px}.cut{gap:0 10px}.cues{grid-column:1/-1}.cues button{min-height:44px}
+.full .t,.end .low{grid-template-columns:minmax(0,1fr)}
+.film{aspect-ratio:auto;max-height:none}.film video{aspect-ratio:16/9;height:auto}.film .over{position:static;padding:26px var(--gut) 44px;background:none}.film.on .over{display:none}
+ol{grid-template-columns:minmax(0,1fr);gap:40px}
+#call .ig,#call .mail,#call #copy{grid-column:1/-1}#call .wa svg{width:84px;height:84px;padding:12px}#call .mail small{font-size:min(15px,3.7vw);white-space:nowrap}}
+@media(min-width:801px){.edit .talk{opacity:0;transform:translateY(24px)}h1{transition:opacity .25s}.mix h1{opacity:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.k,.talk,.shade{transition:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#work">Skip to the work</a>
-<header><div class="in"><nav aria-label="Sections"><b translate="no">Mohamed Kenawy</b><a href="#work">Work</a><a href="#reel">Showreel</a><a href="#contact">Contact</a></nav></div></header>
-
+<a class="skip" href="#full">Skip the video</a>
 <main>
-<section class="hero"><div class="in">
-  <div class="top">
-    <div class="txt"><h1><span class="ln">Hit <button type="button" class="k go word" id="word" aria-label="ENTER, play the edit"><span>ENTER</span></button></span><span class="ln">and do the edit</span><span class="ln">yourself</span></h1><p>I edit gaming videos. This is the recording the way I got it, and one key shows you what I did with it.</p></div>
-    <div class="stage" data-clip="eggs" data-from="6.1" data-end="20.3" data-name="Admin event intro" data-moments="Eggs drop=6.2|Lightning=10|Explosion=11.2">
-    </div>
-  </div>
-</div></section>
+<section class="hero" id="work" aria-label="Work">
+  <nav aria-label="Sections"><b translate="no">Mohamed Kenawy</b><a href="#full">Full videos</a><a href="#reel">Showreel</a><a href="#contact">Contact</a></nav>
+  <div class="talk"><h1><span>I edit full</span><span>gaming videos</span></h1><p id="line">This is the raw recording. Hit ENTER to see the edit.</p></div>
+  <div class="stage" id="stage"><div class="fit"><img id="still" src="../eggs.jpg" alt="" width="1280" height="1440"><video id="v" muted playsinline preload="auto" aria-label="Before and after of an edited intro"></video><canvas id="over" width="1280" height="720"></canvas></div><div class="bar" id="bar"></div><div class="shade"></div></div>
+  <div class="press"><div class="pair"><button type="button" class="k" id="snd" aria-pressed="false"><span>Sound</span></button><button type="button" class="k" id="play"><span>Pause</span></button></div>
+    <button type="button" class="k go" id="enter"><span><i>ENTER</i><em style="font-style:normal" id="what">See the edit</em></span></button></div>
+  <div class="dock"><div class="works" id="works" role="group" aria-label="Choose a video"></div>
+    <div class="cut"><div class="lanes" aria-hidden="true"><span>Voice</span><span>Effects</span></div><div class="trk" id="trk"><canvas id="wave"></canvas><b id="rest"></b><u id="head"></u><input type="range" id="seek" step=".1" aria-label="Position in the clip, in seconds"></div><div class="cues" id="cues"></div></div></div>
+  <input type="range" class="vh" id="cmp" min="0" max="100" step="5" value="0" aria-label="Drag between raw and edited">
+</section>
 
-<section class="two" id="work"><div class="in">
-  <div class="t"><h2>The <i>crown<img class="obj" src="../crown.webp" alt="" width="582" height="352"></i> and the keyboard</h2><p>The crown lands on his head as he says hi, then the wall behind him flips into a keyboard and types ADMIN. One hit breaks it, and you're inside the game.</p></div>
-  <div class="stage side" data-clip="keys" data-from="0.9" data-end="15.9" data-name="Keyboard intro" data-moments="Crown lands=0.9|Wall flips=4.4|Types ADMIN=7.9|Hits ENTER=11.9"></div>
-  <p class="hint">Turn the sound on and hit ENTER twice: you'll hear his voice alone, then his voice with the effects.</p>
-</div></section>
+<section class="full" id="full">
+  <div class="t"><h2>I edit the whole video</h2><div><p>Send me all your footage and I edit the full video, from the first second to the last. The clips above are just a taste.</p><p>Want to watch a whole one? Message me and I'll send you its YouTube link.</p><a class="k go" href="https://wa.me/201067657422?text=Hi%20Mohamed%2C%20can%20I%20see%20a%20full%20video%20you%20edited%3F" target="_blank" rel="noopener"><span>Ask for a full video</span></a></div></div>
+  <div class="long" aria-hidden="true"><div class="tag"><span>The start</span><span>Everything after it, edited too</span></div><svg id="long" viewBox="0 0 1200 180" preserveAspectRatio="none"></svg><u></u></div>
+</section>
 
-<section class="three"><div class="in">
-  <div class="txt"><h2>The egg that broke the screen</h2><p>It jumps off his head, hits the mic and smashes on the camera. Behind the shell, the gameplay starts.</p><p>Instead of a plain cut from talking to playing, the egg takes you there.</p></div>
-  <div class="stage" data-clip="jump" data-from="4.2" data-end="14.5" data-name="Egg intro" data-moments="Egg jumps=4.6|Screen breaks=5.8|60 million=13"></div>
-</div><img class="obj" src="egg.webp" alt="" width="327" height="416"></section>
+<section class="reel" id="reel" aria-label="Showreel">
+  <div class="film" id="film"><video id="reelv" src="../reel.mp4" poster="../reel.jpg" width="1280" height="720" playsinline preload="none"></video><div class="over"><div><h2>Showreel</h2><p>A quick taste of three edits, in 25 seconds.</p></div><button type="button" class="k go" id="reelgo"><span>Play the showreel</span></button></div></div>
+</section>
 
-<section class="reel" id="reel"><div class="in">
-  <div class="t"><h2>Showreel</h2><p>The three intros back to back, in 25 seconds.</p></div>
-  <div class="film"><video id="reelv" src="../reel.mp4" poster="../reel.jpg" width="1280" height="720" playsinline preload="none"></video><button type="button" class="k go" id="reelgo"><span>Play the showreel</span></button></div>
-</div></section>
-
-<section class="how" id="how"><div class="in">
+<section class="how" id="how">
   <h2>How we'll work</h2>
   <ol>
-    <li><img src="../step1.jpg" alt="Raw face cam and gameplay side by side" loading="lazy" width="960" height="540"><div><b>Send</b><p>Your face cam and gameplay just as they are, plus a video whose style you like.</p></div></li>
-    <li><img src="step2.jpg" alt="A shot turning from raw into the edit" loading="lazy" width="960" height="540"><div><b>Watch</b><p>I build the opening seconds: the idea, the motion, the text and the sound effects. You watch and tell me what to change.</p></div></li>
-    <li><img src="../step3.jpg" alt="The keyboard wall breaking in the finished intro" loading="lazy" width="960" height="540"><div><b>Post</b><p>You get the final video in 1080p at 60 fps, ready for your channel.</p></div></li>
+    <li><img src="../step1.jpg" alt="Raw face cam and gameplay side by side" loading="lazy" width="960" height="540"><b>Send</b><p>All the footage for your video, face cam and gameplay, plus a video whose style you like.</p></li>
+    <li><img src="step2.jpg" alt="A shot turning from raw into the edit" loading="lazy" width="960" height="540"><b>Watch</b><p>I edit the full video. You watch it and tell me what to change.</p></li>
+    <li><img src="../step3.jpg" alt="The keyboard wall breaking in a finished intro" loading="lazy" width="960" height="540"><b>Post</b><p>You get the full video in 1080p at 60 fps, ready for your channel.</p></li>
   </ol>
-</div></section>
+</section>
 
-<section class="end" id="contact"><div class="in">
-  <div class="say"><h2>Send me a raw clip</h2><p>A small piece from your channel is enough. Tell me what viewers should feel in the first 15 seconds.</p></div>
-  <div id="call"></div>
-</div></section>
+<section class="end" id="contact">
+  <h2>Send me your next video</h2>
+  <div class="low"><p>Tell me what it's about and send me the footage. I edit the full video.</p><div id="call"></div></div>
+</section>
 </main>
-<footer><div class="in"><bdi dir="ltr" translate="no">Mohamed Kenawy</bdi><span>Hamode footage used with permission. These intros are test versions made on real recordings.</span></div></footer>
+<footer><span translate="no">Mohamed Kenawy</span><span>Hamode footage used with permission. The clips here are test edits made on real recordings.</span></footer>
 
 <script>
 {
 const MAIL = 'mohamedkenawy55@icloud.com', $ = i => document.getElementById(i);
+const CLIPS = [
+  { k: 'eggs', name: 'Admin event', from: 6.1, end: 20.3, cues: [['Eggs drop', 6.2], ['Lightning', 10], ['Explosion', 11.2]] },
+  { k: 'keys', name: 'Crown and keyboard', from: .9, end: 15.9, cues: [['Crown lands', .9], ['Wall flips', 4.4], ['Types ADMIN', 7.9], ['Hits ENTER', 11.9]] },
+  { k: 'jump', name: 'The egg', from: 4.2, end: 14.5, cues: [['Egg jumps', 4.6], ['Screen breaks', 5.8], ['60 million', 13]] } ];
+// loudness of each clip, one character per slice: [voice, effects]. Measured from the clips by Scripts/v4_build.py
+const WAVE = {"eggs": ["lphrjtgogsh43umptuuqilzp94i8xqtpb3plpha2gpjdafstqhvzazkuiqqugqxouzpqsrxnjsqssjsorvrampprsqsvhujjsvlxkxvumlvvqznsloqwxlwwymvuakjucvtvfxqusjuquhrodrwfrw", "0065jquzuijehoxztpuqmad34220000000000000000455455865b78bdhhzzymlgc510000000000000016j41000000000000000000000000000000000000000000036bf3100000000000000"], "keys": ["jutyzvvuqqztunpmnsvwq46zuvvwvznnnpsvxq75upqrpoqkqqvxwvlzvxv93axvorvnqxutsrrtwsgqokmqmvxnrzsuttsppqptrukvllsuvvvovywrynulruqlvsqiqmursuxzgsguxxwrtqurxv", "bbaqzma31000000000000007a184888000000005fhd9bbcd6ccba584320000000000254fe300d10d49ca20cb00600000000000000000000004zzznpjca7778766ga7665414554154146777"], "jump": ["qspwsnqqytnzj7sfvof8kxqobvwysrnia419yrnjusqm93uqructoxnshopomuknqpsrrrph945tqqtqnnwhfkvstqvqvxrtqtmtdswqqwtc328xqb42ibnttsngpvwmsvoipzs9diyzyzxyyvp421", "00000000003emnnjga3zsc963kwzd7cjvzzwjkjea895544210000000000000000000000000f10000000000000000000000000000000000000000000000000000000003ea21h9gd7bd64100"]};
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, W = 1280, H = 720, N = 32, M = 18, inks = ['#e6dac5', '#7a5031', '#b99a72', '#15110d', '#d79a4c', '#fff'];
+const hero = document.querySelector('.hero'), stage = $('stage'), fit = stage.firstChild, v = $('v'), still = $('still'), over = $('over'), g = over.getContext('2d'), wc = $('wave'), wg = wc.getContext('2d'), seek = $('seek'), cmp = $('cmp');
+let clip, edit = calm, mid = null, wipe = 0, held = calm, seen = true, touched = false, want = 0, width = 0, lit = -2, shown = null, flags = [], sound = false, AC, cut, voice, effects, src = null, zero = 0, off = 0, bad = 0;
+
+const order = Array.from({ length: N * M }, (_, i) => Math.hypot((i % N - N / 2 + .5) / N, ((i / N | 0) - M / 2 + .5) / M) * .95 + Math.random() * .3);
+const from = e => e ? H : 0;                              // where each version sits in the file
+
+const waves = () => {                                     // drawn once; while playing only the playhead slides
+  const w = wc.width, h = wc.height, r = WAVE[clip.k]; if (!w || !r) return; const u = w / r[0].length; wg.clearRect(0, 0, w, h);
+  r.forEach((row, l) => { wg.globalAlpha = l && !edit && mid === null ? .22 : 1; wg.fillStyle = l ? '#d98d3c' : '#dccbaa'; for (let i = 0; i < row.length; i++) { const a = Math.max(h * .02, parseInt(row[i], 36) / 35 * h * .2); wg.fillRect(i * u, h * (l ? .75 : .29) - a, Math.max(1, u * .66), a * 2); } });
+  wg.globalAlpha = 1; wg.fillStyle = '#f7f0e3'; const d = Math.round(h / 8); for (const [, x] of clip.cues) wg.fillRect(Math.min(w - d, (x - clip.from) / (clip.end - clip.from) * w), 0, d, d);
+};
+const head = () => {
+  const t = v.readyState ? v.currentTime : want, p = Math.max(0, Math.min(1, (t - clip.from) / (clip.end - clip.from)));
+  $('head').style.transform = `translateX(${p * width}px)`; $('rest').style.transform = `scaleX(${1 - p})`;
+  let i = -1; clip.cues.forEach((c, j) => { if (c[1] <= t + .05) i = j; }); if (i !== lit) { lit = i; flags.forEach((f, j) => f.classList.toggle('on', j === i)); }
+};
+new ResizeObserver(() => { const d = Math.min(2, devicePixelRatio || 1); width = wc.clientWidth; wc.width = width * d; wc.height = wc.clientHeight * d; waves(); head(); }).observe(wc);
+
+const split = () => {                                     // comparing holds one frame: its edited half is copied once, then only the edge moves
+  if (mid === null) return; g.clearRect(0, 0, W, H); g.drawImage(v.readyState > 1 ? v : still, 0, H, W, H, 0, 0, W, H);
+};
+let ticking = false;
+const tick = () => { head(); follow(); if (!v.paused) requestAnimationFrame(tick); else ticking = false; };
+const run = () => { if (!ticking) { ticking = true; requestAnimationFrame(tick); } };
+
+const say = () => {
+  const on = edit || mid !== null; hero.classList.toggle('edit', edit && mid === null); hero.classList.toggle('mix', mid !== null); $('what').textContent = edit && mid === null ? 'Back to raw' : 'See the edit';
+  $('line').textContent = mid !== null ? 'Paused so you can compare. Hit ENTER to keep watching.' : edit ? "That's the edit. Hit ENTER again for the raw recording." : 'This is the raw recording. Hit ENTER to see the edit.';
+  $('bar').style.display = mid === null ? 'none' : 'block'; if (mid !== null) $('bar').style.transform = `translateX(${fit.offsetLeft - fit.offsetWidth / 2 + fit.offsetWidth * mid / 100}px)`;
+  over.style.visibility = mid !== null || wipe ? 'visible' : 'hidden'; over.style.clipPath = mid === null ? '' : `inset(0 ${100 - mid}% 0 0)`; cmp.value = mid ?? (edit ? 100 : 0);
+  if (effects) effects.gain.setTargetAtTime(on ? 1 : 0, AC.currentTime, .03); if (on !== shown) { shown = on; waves(); }
+};
+const set = to => {                                       // keep one picture of the old version, switch the video under it, then let the picture fall apart
+  const s = v.readyState > 1 ? v : still, was = edit; g.clearRect(0, 0, W, H); const mark = ++wipeId;
+  if (!calm && (s === v || still.complete)) {
+    const x = mid === null ? (was ? W : 0) : Math.round(W * mid / 100); if (x) g.drawImage(s, 0, H, x, H, 0, 0, x, H); if (x < W) g.drawImage(s, x, 0, W - x, H, x, 0, W - x, H);
+    wipe = 1; const t0 = performance.now(), gone = new Uint8Array(N * M), cw = W / N, ch = H / M;
+    const step = () => { if (mark !== wipeId) return; const p = (performance.now() - t0) / 640;
+      for (let i = 0; i < order.length; i++) { if (gone[i] === 2) continue; const x = i % N * cw, y = (i / N | 0) * ch; if (order[i] < p) { g.clearRect(x, y, cw, ch); gone[i] = 2; } else if (!gone[i] && order[i] < p + .1) { g.fillStyle = inks[i * 7 % inks.length]; g.fillRect(x, y, cw, ch); gone[i] = 1; } }
+      if (p < 1.05) requestAnimationFrame(step); else { wipe = 0; say(); } };
+    requestAnimationFrame(step);
+  }
+  mid = null; edit = to; say(); sync();
+};
+let wipeId = 0;
+const press = () => { const b = $('enter'); b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 150); set(mid !== null ? true : !edit); };
+const hand = () => { touched = true; press(); };
+const slide = c => { touched = true; wipeId++; wipe = 0; c = Math.max(0, Math.min(100, c)); if (c < 1 || c > 99) { mid = null; edit = c > 50; g.clearRect(0, 0, W, H); } else { const start = mid === null; mid = c; edit = false; if (start) { v.pause(); split(); } } say(); if (mid === null) sync(); };
+
+const sync = () => { if (seen && !held && mid === null && !document.hidden) v.play().catch(() => {}); else v.pause(); };
+const names = () => { $('play').firstChild.textContent = v.paused ? 'Play' : 'Pause'; $('snd').setAttribute('aria-pressed', String(sound)); };
+const goTo = t => { want = t; if (v.readyState) v.currentTime = t; head(); };
+const load = i => {
+  clip = CLIPS[i]; want = clip.from; lit = -2; mid = null; wipeId++; wipe = 0; g.clearRect(0, 0, W, H);
+  v.style.opacity = 0; still.src = `../${clip.k}.jpg`; v.src = `../${clip.k}.mp4`; seek.min = clip.from; seek.max = clip.end; seek.value = clip.from;
+  [...$('works').children].forEach((b, j) => b.setAttribute('aria-pressed', String(i === j)));
+  $('cues').innerHTML = clip.cues.map((c, j) => `<button type="button" id="go-${clip.k}-${j}">${c[0]}</button>`).join(''); flags = [...$('cues').children];
+  flags.forEach((f, j) => { f.onclick = () => { touched = true; held = false; goTo(clip.cues[j][1]); if (!edit || mid !== null) set(true); sync(); look(); }; });
+  if (sound) fetchTrack(clip.k); shown = null; say(); head(); sync();
+};
+const look = () => { const b = stage.getBoundingClientRect(); if (b.top < -40) stage.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); };
+$('works').innerHTML = CLIPS.map(c => `<button type="button" id="w-${c.k}"><i style="background-image:url(../${c.k}.jpg)"></i><span>${c.name}</span></button>`).join('');
+[...$('works').children].forEach((b, i) => { b.onclick = () => { touched = true; held = false; if (CLIPS[i] !== clip) load(i); if (!edit) set(true); look(); }; });
+
+v.addEventListener('loadedmetadata', () => { v.currentTime = want; });
+v.addEventListener('seeked', () => { v.style.opacity = 1; head(); split(); });
+v.addEventListener('ended', () => { v.currentTime = clip.from; sync(); });
+v.addEventListener('play', () => { names(); run(); }); v.addEventListener('pause', names);
+v.addEventListener('timeupdate', () => { if (document.activeElement !== seek) seek.value = v.currentTime; });
+seek.addEventListener('input', () => { touched = true; goTo(+seek.value); }); seek.addEventListener('change', () => seek.blur());
+cmp.addEventListener('input', () => slide(+cmp.value));
+$('enter').onclick = hand; $('play').onclick = () => { held = !v.paused; if (mid !== null) set(true); else sync(); };
+// The video itself stays silent, so phones let it stop and start again while scrolling. The sound follows the picture's clock:
+// it stops when the picture stops, starts where the picture is, and is put back if the two ever drift apart.
+const tracks = {}, lag = () => AC.outputLatency || AC.baseLatency || 0;
+const fetchTrack = k => tracks[k] ??= fetch(k + '.m4a').then(r => r.arrayBuffer()).then(b => AC.decodeAudioData(b)).then(b => { tracks[k].buf = b; sing(); }).catch(() => { delete tracks[k]; });
+const hush = () => { if (src) { src.stop(); src.disconnect(); src = null; } };
+const sing = () => {
+  hush(); const b = sound && tracks[clip.k]?.buf; if (!b || AC.state !== 'running' || v.paused || v.seeking || v.readyState < 3) return;
+  const at = AC.currentTime + .02, pos = v.currentTime + .02 + lag(); if (pos >= b.duration) return;
+  src = AC.createBufferSource(); src.buffer = b; src.connect(cut); src.start(at, pos); zero = at - pos; off = bad = 0;
+};
+const follow = () => {
+  if (!sound || !AC) return; if (v.readyState < 3) return hush(); if (!src) return sing();
+  off += AC.currentTime - zero - lag() - v.currentTime; if (++bad === 12) { if (Math.abs(off / 12) > .06) sing(); else off = bad = 0; }
+};
+const wake = () => { if (sound && AC && AC.state !== 'running' && !document.hidden) AC.resume().then(sing, () => {}); };
+$('snd').onclick = () => {
+  sound = !sound; if (!sound) { hush(); names(); return; }
+  if (!AC) {                                              // left channel is the voice, right channel the effects: both go to the middle
+    if (navigator.audioSession) navigator.audioSession.type = 'playback';
+    AC = new (window.AudioContext || window.webkitAudioContext)(); cut = AC.createChannelSplitter(2);
+    voice = AC.createGain(); effects = AC.createGain(); for (const x of [voice, effects]) { x.channelCount = 1; x.channelCountMode = 'explicit'; x.connect(AC.destination); }
+    voice.gain.value = .9; effects.gain.value = edit || mid !== null ? 1 : 0; cut.connect(voice, 0); cut.connect(effects, 1);
+  }
+  AC.resume().then(sing, () => {}); fetchTrack(clip.k); held = false; if (mid !== null) set(true); else sync(); sing(); names();
+};
+for (const e of ['pause', 'waiting', 'seeking', 'emptied']) v.addEventListener(e, hush); for (const e of ['playing', 'seeked']) v.addEventListener(e, sing);
+addEventListener('pointerdown', wake); document.addEventListener('visibilitychange', () => { sync(); wake(); });
+let down = null;                                          // on the picture: a tap is ENTER, a drag compares
+stage.addEventListener('pointerdown', e => { down = { x: e.clientX, drag: false }; });
+stage.addEventListener('pointermove', e => { if (!down) return; if (!down.drag && Math.abs(e.clientX - down.x) > 8) { down.drag = true; stage.setPointerCapture(e.pointerId); } if (down.drag) { const b = fit.getBoundingClientRect(); slide((e.clientX - b.left) / b.width * 100); } });
+stage.addEventListener('pointerup', () => { if (down && !down.drag) hand(); down = null; }); stage.addEventListener('pointercancel', () => { down = null; });
+addEventListener('resize', () => { if (mid !== null) say(); });
+addEventListener('keydown', e => { if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || e.key !== 'Enter' || document.activeElement !== document.body || !seen) return; e.preventDefault(); hand(); });
+new IntersectionObserver(e => { seen = e[e.length - 1].isIntersecting; sync(); }, { threshold: .35 }).observe(stage);
+load(0); names();
+if (!calm) setTimeout(() => { if (!touched && seen) press(); }, 5200);   // nobody pressed: the key goes down once by itself
+
+const rv = $('reelv'); $('reelgo').onclick = () => rv.play();
+rv.addEventListener('play', () => { $('film').classList.add('on'); rv.controls = true; if (sound) $('snd').click(); });
+new IntersectionObserver(e => { if (!e[e.length - 1].isIntersecting) rv.pause(); }, { threshold: .2 }).observe(rv);
+
+// a whole episode on a timeline: picture, text, sound. A drawing, not a real project
+{ let r = 7, s = ''; const rnd = () => (r = r * 16807 % 2147483647) / 2147483647;
+  [['#4a3020', 0, 74, .985], ['#a9875c', 84, 30, .42], ['#15110d', 124, 56, .8]].forEach(([c, y, h, fill], l) => { for (let x = 0; x < 1200;) { const intro = x < 120, w = intro ? 5 + rnd() * 13 : 14 + rnd() * (l === 1 ? 34 : 62); if (rnd() < (intro ? Math.max(fill, .8) : fill)) { const k = l === 2 ? .35 + rnd() * .65 : 1; s += `<rect x="${x.toFixed(1)}" y="${(y + (h - h * k) / 2).toFixed(1)}" width="${Math.min(w - 2, 1200 - x).toFixed(1)}" height="${(h * k).toFixed(1)}" fill="${intro ? '#c9822f' : c}"/>`; } x += w; } });
+  $('long').innerHTML = s; }
+
 // pixel icons, one character per pixel
 const ICON = {
 wa: `.....######.....
@@ -264,135 +354,10 @@ mail: `................
 .##############.
 ................
 ................` };
-// loudness of each clip, one character per slice: [voice, effects]. Made from the clips by Scripts/v4_build.py
-const WAVE = {"eggs": ["lphrjtgogsh43umptuuqilzp94i8xqtpb3plpha2gpjdafstqhvzazkuiqqugqxouzpqsrxnjsqssjsorvrampprsqsvhujjsvlxkxvumlvvqznsloqwxlwwymvuakjucvtvfxqusjuquhrodrwfrw", "0065jquzuijehoxztpuqmad34220000000000000000455455865b78bdhhzzymlgc510000000000000016j41000000000000000000000000000000000000000000036bf3100000000000000"], "keys": ["jutyzvvuqqztunpmnsvwq46zuvvwvznnnpsvxq75upqrpoqkqqvxwvlzvxv93axvorvnqxutsrrtwsgqokmqmvxnrzsuttsppqptrukvllsuvvvovywrynulruqlvsqiqmursuxzgsguxxwrtqurxv", "bbaqzma31000000000000007a184888000000005fhd9bbcd6ccba584320000000000254fe300d10d49ca20cb00600000000000000000000004zzznpjca7778766ga7665414554154146777"], "jump": ["qspwsnqqytnzj7sfvof8kxqobvwysrnia419yrnjusqm93uqructoxnshopomuknqpsrrrph945tqqtqnnwhfkvstqvqvxrtqtmtdswqqwtc328xqb42ibnttsngpvwmsvoipzs9diyzyzxyyvp421", "00000000003emnnjga3zsc963kwzd7cjvzzwjkjea895544210000000000000000000000000f10000000000000000000000000000000000000000000000000000000003ea21h9gd7bd64100"]};
 const svg = k => `<svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">${ICON[k].split('\n').map((r, y) => [...r.matchAll(/#+/g)].map(m => `<path d="M${m.index} ${y}h${m[0].length}v1h-${m[0].length}z"/>`).join('')).join('')}</svg>`;
-const link = (k, t, s, u) => `<a class="k lite ${k}" href="${u}" target="_blank" rel="noopener"><span>${svg(k)}<span><em>${t}</em><small translate="no">${s}</small></span></span></a>`;
-$('call').innerHTML = link('wa', 'WhatsApp', '+20 106 765 7422', 'https://wa.me/201067657422') + link('ig', 'Instagram', '@mohamedkenawy___', 'https://www.instagram.com/mohamedkenawy___')
-  + `<div class="row">${link('mail', 'Email', MAIL, 'mailto:' + MAIL)}<button type="button" class="k" id="copy" ><span aria-live="polite">Copy email</span></button></div>`;
+const link = (k, t, s, u) => `<a class="k ${k}" href="${u}" target="_blank" rel="noopener"><span>${svg(k)}<span><em>${t}</em><small translate="no">${s}</small></span></span></a>`;
+$('call').innerHTML = link('wa', 'WhatsApp', '+20 106 765 7422', 'https://wa.me/201067657422') + link('ig', 'Instagram', '@mohamedkenawy___', 'https://www.instagram.com/mohamedkenawy___') + link('mail', 'Email', MAIL, 'mailto:' + MAIL) + '<button type="button" class="k" id="copy"><span aria-live="polite">Copy email</span></button>';
 $('copy').onclick = async () => { const s = $('copy').firstChild; try { await navigator.clipboard.writeText(MAIL); s.textContent = 'Copied'; } catch { s.textContent = 'Not copied'; } setTimeout(() => { s.textContent = 'Copy email'; }, 2200); };
-
-const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, all = [], W = 1280, H = 720, N = 32, M = 18, DUR = 620;
-const inks = ['#e6dac5', '#6b4529', '#b99a72', '#15110d', '#d79a4c', '#fff'];
-const tap = o => { o.classList.add('down'); setTimeout(() => o.classList.remove('down'), 140); };
-let AC;
-document.querySelectorAll('.stage').forEach((box, n) => {
-  const { clip: k, name } = box.dataset, from = +box.dataset.from, end = +box.dataset.end, band = box.closest('section');
-  const wipeBar = `<input type="range" id="cut-${k}" min="0" max="100" step=".5" value="0" aria-label="Drag between raw and edited, ${name}"`;
-  box.insertAdjacentHTML('afterbegin', `<div class="shot"><div class="scr"><video src="../${k}.mp4" muted playsinline preload="${n ? 'none' : 'auto'}"></video><canvas width="${W}" height="${H}" role="img" aria-label="${name}"></canvas><div class="bar"></div><div class="now" aria-live="polite"></div></div>${n ? wipeBar + ' class="vh">' : ''}<canvas class="fx" width="900" height="600"></canvas></div>
-  <div class="deck"><button type="button" class="k go" id="enter-${k}"><span></span></button>
-  ${n ? '' : `<label class="k space"><span><bdi>Raw</bdi><bdi>Edited</bdi></span><i></i>${wipeBar}></label>`}
-  <button type="button" class="k lite" id="snd-${k}" aria-pressed="false"><span>Sound</span></button><button type="button" class="k lite" id="play-${k}"><span></span></button></div>`);
-  const q = s => box.querySelector(s), shot = q('.shot'), scr = q('.scr'), v = q('video'), g = q('.scr canvas').getContext('2d'), fxc = q('.fx'), fx = fxc.getContext('2d'), bar = q('.bar'), now = q('.now');
-  box.querySelectorAll(':scope>.obj').forEach(o => shot.append(o));
-  const enter = q('.deck .go'), range = q('#cut-' + k), thumb = q('.space i'), snd = q('#snd-' + k), play = q('#play-' + k), still = new Image();
-  const me = { box, v, cut: 0, held: calm, seen: false, touched: false }; all.push(me);
-  let wipe = null, voice, effects, want = from;
-  const order = Array.from({ length: N * M }, (_, i) => Math.hypot((i % N - N / 2 + .5) / N, ((i / N | 0) - M / 2 + .5) / M) * .95 + Math.random() * .3);
-
-  // the timeline under the clip
-  const cues = box.dataset.moments.split('|').map(s => { const [t, x] = s.split('='); return { t, x: +x }; });
-  const strip = document.createElement('div'); strip.className = 'cut';
-  strip.innerHTML = `<div class="lanes" aria-hidden="true"><span>Voice</span><span>Effects</span></div><div class="trk"><canvas></canvas><input type="range" id="at-${k}" min="${from}" max="${end}" step=".1" value="${from}" aria-label="Position in the clip in seconds, ${name}"></div><div class="cues">${cues.map((c, i) => `<button type="button" id="go-${k}-${i}"><span>${c.t}</span></button>`).join('')}</div>`;
-  (n ? box : box.parentElement.querySelector('h1').parentElement).append(strip);
-  const tc = strip.querySelector('canvas'), tg = tc.getContext('2d'), seek = strip.querySelector('input'), flags = [...strip.querySelectorAll('.cues button')]; let lit = -1;
-  const track = () => {
-    const w = tc.width, h = tc.height, wave = WAVE[k]; if (!w || !wave) return;
-    const t = v.readyState ? v.currentTime : want, p = Math.max(0, Math.min(1, (t - from) / (end - from))), u = w / wave[0].length, dot = Math.round(h / 8);
-    tg.clearRect(0, 0, w, h);
-    wave.forEach((row, l) => { const on = l ? .2 + .8 * Math.min(1, me.cut / 50) : 1; tg.fillStyle = l ? '#d98d3c' : '#dccbaa';
-      for (let i = 0; i < row.length; i++) { const a = Math.max(h * .02, parseInt(row[i], 36) / 35 * h * .2); tg.globalAlpha = on * (i / row.length < p ? 1 : .55); tg.fillRect(i * u, h * (l ? .75 : .29) - a, Math.max(1, u * .68), a * 2); } });
-    tg.globalAlpha = 1; tg.fillStyle = '#f7f0e3'; for (const c of cues) tg.fillRect(Math.min(w - dot, (c.x - from) / (end - from) * w), 0, dot, dot);
-    tg.fillStyle = '#fff'; tg.fillRect(Math.min(w - 3, p * w), 0, Math.max(2, h / 26), h);
-    if (document.activeElement !== seek) seek.value = t;
-    const i = t < cues[0].x - .3 ? -1 : cues.findLastIndex(c => c.x <= t + .05); if (i !== lit) { lit = i; flags.forEach((f, j) => f.classList.toggle('on', j === i)); }
-  };
-  new ResizeObserver(() => { const d = Math.min(2, devicePixelRatio || 1); tc.width = tc.clientWidth * d; tc.height = tc.clientHeight * d; track(); }).observe(tc);
-
-  // one file holds both versions (raw above, finished below), so they stay on the same frame
-  const part = (src, y, x, w) => { if (w > 0) g.drawImage(src, x, y, w, H, x, 0, w, H); };
-  const paint = () => {
-    track(); const src = v.readyState > 1 ? v : still.naturalWidth ? still : null; if (!src) return;
-    if (wipe) {
-      const p = (performance.now() - wipe.t) / DUR, a = wipe.to ? H : 0;
-      part(src, H - a, 0, W); g.save(); g.beginPath(); const edge = [];
-      order.forEach((o, i) => { const x = i % N * W / N, y = (i / N | 0) * H / M; if (o < p) g.rect(x, y, W / N, H / M); else if (o < p + .09) edge.push([x, y, i]); });
-      g.clip(); part(src, a, 0, W); g.restore();
-      for (const [x, y, i] of edge) { g.fillStyle = inks[i * 7 % inks.length]; g.fillRect(x, y, W / N, H / M); }
-      if (p >= 1.05) wipe = null; if (v.paused) requestAnimationFrame(paint);
-      return;
-    }
-    const x = Math.round(W * me.cut / 100); part(src, H, 0, x); part(src, 0, x, W - x);
-  };
-  const gains = () => { if (effects) effects.gain.setTargetAtTime(Math.min(1, me.cut / 50), AC.currentTime, .03); };
-  const show = () => {
-    const c = me.cut, mid = c > 0 && c < 100, fin = c >= 50;
-    range.value = c; if (thumb) thumb.style.left = `calc(18px + (100% - 36px)*${c / 100})`; bar.style.display = mid ? 'block' : 'none'; bar.style.left = c + '%';
-    band.classList.toggle('fin', fin); const t = mid ? 'Raw and edited' : fin ? 'The edit' : 'Raw recording'; if (now.textContent !== t) now.textContent = t;
-    enter.firstChild.innerHTML = `<bdi class="e">ENTER</bdi> ${fin ? 'Back to raw' : 'Play the edit'}`; gains(); paint();
-  };
-  const burst = () => {
-    const P = Array.from({ length: 80 }, (_, i) => { const a = Math.random() * 6.283, s = 5 + Math.random() * 13; return [450, 300, Math.cos(a) * s * 1.5, Math.sin(a) * s - 3, 7 + Math.random() * 15, inks[i % inks.length]]; }); let t0, last;
-    const step = t => { t0 ??= t; const d = Math.min(3, (t - (last ?? t)) / 16.7); last = t; fx.clearRect(0, 0, 900, 600); if (t - t0 > 1000) return;
-      fx.globalAlpha = Math.min(1, (1000 - t + t0) / 300); for (const o of P) { o[0] += o[2] * d; o[1] += o[3] * d; o[3] += .55 * d; o[2] *= 1 - .015 * d; fx.fillStyle = o[5]; fx.fillRect(o[0], o[1], o[4], o[4]); } requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  };
-  me.press = byHand => {                                 // the flying pixels and the shake answer a real press; by itself the picture only changes
-    const to = me.cut < 50; me.cut = to ? 100 : 0; tap(enter); if (!n) tap($('word'));
-    if (!calm) { wipe = { t: performance.now(), to }; if (to && byHand) { burst(); box.classList.remove('hit'); void box.offsetWidth; box.classList.add('hit'); } }
-    show();
-  };
-  me.hand = () => { me.touched = true; me.press(true); };
-  const slide = c => { me.touched = true; wipe = null; me.cut = Math.max(0, Math.min(100, c)); show(); };
-  const loop = () => { paint(); if (!v.paused) requestAnimationFrame(loop); };
-  const names = () => { play.firstChild.textContent = v.paused ? 'Play' : 'Pause'; snd.setAttribute('aria-pressed', String(!v.muted)); };
-  me.sync = () => { if (me.seen && !me.held) v.play().catch(() => {}); else v.pause(); }; me.names = names;
-  const goTo = t => { want = t; if (v.readyState) v.currentTime = t; else v.load(); };
-  me.jump = t => {
-    me.touched = true; me.held = false; goTo(t);
-    if (me.cut < 100) { if (me.cut < 50) me.press(); else { me.cut = 100; show(); } }
-    const b = scr.getBoundingClientRect(); if (b.top < 0 || b.bottom > innerHeight) scr.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
-    v.play().catch(() => {});
-  };
-  flags.forEach((f, i) => { f.onclick = () => me.jump(cues[i].x); });
-  seek.addEventListener('input', () => goTo(+seek.value)); seek.addEventListener('change', () => seek.blur());
-
-  enter.onclick = me.hand; if (!n) $('word').onclick = me.hand;
-  range.addEventListener('input', () => slide(+range.value));
-  play.onclick = () => { me.held = !v.paused; me.sync(); };
-  snd.onclick = () => {
-    const on = v.muted;
-    if (on && !voice) {                                  // left channel is the voice, right channel the effects: both go to the middle
-      AC ??= new (window.AudioContext || window.webkitAudioContext)(); const s = AC.createMediaElementSource(v), cut = AC.createChannelSplitter(2);
-      voice = AC.createGain(); effects = AC.createGain(); for (const x of [voice, effects]) { x.channelCount = 1; x.channelCountMode = 'explicit'; x.connect(AC.destination); }
-      voice.gain.value = .9; effects.gain.value = Math.min(1, me.cut / 50); s.connect(cut); cut.connect(voice, 0); cut.connect(effects, 1);
-    }
-    if (AC) AC.resume(); all.forEach(o => { o.v.muted = true; o.names(); }); v.muted = !on; if (on) { me.held = false; me.sync(); } names();
-  };
-  let down = null;                                       // on the picture: a tap is ENTER, a drag moves the line
-  scr.addEventListener('pointerdown', e => { down = { x: e.clientX, drag: false }; });
-  scr.addEventListener('pointermove', e => { if (!down) return; if (!down.drag && Math.abs(e.clientX - down.x) > 8) { down.drag = true; scr.setPointerCapture(e.pointerId); } if (down.drag) { const b = scr.getBoundingClientRect(); slide((e.clientX - b.left) / b.width * 100); } });
-  scr.addEventListener('pointerup', () => { if (down && !down.drag) me.hand(); down = null; }); scr.addEventListener('pointercancel', () => { down = null; });
-
-  still.onload = paint; still.src = '../' + k + '.jpg';
-  v.addEventListener('loadedmetadata', () => { v.currentTime = want; });
-  v.addEventListener('ended', () => { v.currentTime = from; me.sync(); });
-  v.addEventListener('play', () => { names(); loop(); }); v.addEventListener('pause', names); v.addEventListener('seeked', paint);
-  if (calm) me.cut = 100;
-  names(); show();
-  let shown = false;
-  new IntersectionObserver(e => {
-    me.seen = e[e.length - 1].isIntersecting; me.sync();
-    if (me.seen && !shown && !calm) { shown = true; setTimeout(() => { if (!me.touched && me.cut === 0) me.press(!n); }, n ? 1500 : 2100); }   // the key goes down once by itself, to show what it does
-  }, { threshold: .5 }).observe(scr);
-});
-addEventListener('keydown', e => {                       // the real keyboard works too: ENTER edits
-  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
-  if (e.key !== 'Enter' || document.activeElement !== document.body) return;
-  const o = all.find(o => o.seen); if (o) { e.preventDefault(); o.hand(); }
-});
-const rv = $('reelv'); $('reelgo').onclick = () => rv.play();
-rv.addEventListener('play', () => { $('reelgo').hidden = true; $('reelgo').style.display = 'none'; rv.controls = true; all.forEach(o => { o.v.muted = true; o.names(); }); });
 }
 </script>
 </body>
