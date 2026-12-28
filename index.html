@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Mohamed Kenawy</title>
+<meta name="claude:search" content="Portfolio of Mohamed Kenawy, a gaming video editor, in Egyptian Arabic. Raw footage plays until the visitor presses a big orange ENTER key, then it breaks into pixels and becomes the finished intro with its sound effects. Keys jump to the best moments, a space bar slides between before and after. Three intros, a 25 second showreel, how we work, and WhatsApp, Instagram and email keys with purple pixel icons, on lilac, pink and ice blue bands.">
+<meta name="description" content="Mohamed Kenawy، مونتير جيمنج. دوس ENTER وشوف التسجيل الخام وهو بيتحول لانترو.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamed Kenawy | مونتير جيمنج">
+<meta property="og:description" content="دوس ENTER وشوف التسجيل الخام وهو بيتحول لانترو.">
+<meta property="og:url" content="https://mohamedkenawy55-pixel.github.io/">
+<meta property="og:image" content="https://mohamedkenawy55-pixel.github.io/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<!-- the pixel face is loaded with English letters and digits only: its Arabic letters do not join on iPhone -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Handjet:wght@700&text=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1d0b3f;--lilac:#bfa0ff;--pink:#ff9fcd;--ice:#9fdcff;--gold:#ffb62e;--mauve:#6a35d6;--head:Changa,"Arial Black",Tahoma,sans-serif;--pix:Handjet,Changa,Tahoma,sans-serif;--gut:max(4vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--lilac);color:var(--ink);font:400 17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2{font-family:var(--head);font-weight:800;line-height:1.22;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.4vw,64px)}h2{font-size:clamp(34px,4.2vw,58px)}
+p{margin:0;max-width:52ch}a{color:inherit}bdi{unicode-bidi:isolate}
+.in{max-width:1280px;margin-inline:auto}
+section,header,footer{padding-inline:var(--gut)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding-block:12px}
+nav b{font:800 24px/1.1 var(--head);direction:ltr;margin-left:auto}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}
+
+/* keys: a deep base with a lighter top face, like the wall in the intro */
+.k{--c:#8f63ea;--f:#a985f5;--d:#5c2fb8;--t:#fff;display:inline-block;padding:3px 5px 10px;border:0;border-radius:11px;background:var(--c);box-shadow:0 7px 0 var(--d),0 11px 0 rgba(29,11,63,.22);color:var(--t);font:700 19px/1.2 var(--head);text-decoration:none;cursor:pointer;transition:transform .07s,box-shadow .07s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.k>span{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;height:100%;padding:0 16px;border-radius:8px;background:var(--f)}
+.k:hover>span{filter:brightness(1.07)}
+.k:active,.k.down{transform:translateY(7px);box-shadow:0 0 0 var(--d),0 3px 0 rgba(29,11,63,.22)}
+.k bdi.e{font:700 1.4em/1 var(--pix)}
+.go{--c:#e65606;--f:#ff7f2a;--d:#9c3500;--t:#1d0b3f}
+.lite{--c:#d9c6ff;--f:#f3ebff;--d:#7a4fd6;--t:#1d0b3f}
+.lite[aria-pressed=true]{--c:#f0a112;--f:#ffc64d;--d:#a86a00}
+:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
+.word{direction:ltr;vertical-align:.02em;font:700 .76em/1 var(--pix);padding:.05em .1em .2em;border-radius:.2em;box-shadow:0 .12em 0 var(--d);cursor:default}
+.word>span{min-height:0;padding:.1em .32em .14em;border-radius:.14em}
+
+.hero{padding-block:4px 30px}.hero,.work{overflow-x:clip}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,3vw,48px);align-items:center}
+.txt{display:grid;gap:16px}
+.shot{position:relative}
+.scr{position:relative;aspect-ratio:16/9;border:9px solid var(--ink);border-radius:18px;background:var(--ink);overflow:hidden;direction:ltr;touch-action:pan-y;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+.scr video{position:absolute;width:2px;height:2px;opacity:0;pointer-events:none}
+.scr canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.bar{position:absolute;inset-block:0;width:5px;margin-left:-2.5px;background:#fff;pointer-events:none;display:none}
+.now{position:absolute;top:14px;right:14px;padding:3px 14px 4px;border-radius:7px;background:#fff;font:700 18px/1.5 var(--head);direction:rtl;pointer-events:none}
+.fin .now{background:var(--gold)}
+.fx{position:absolute;inset:-14%;width:128%;height:128%;pointer-events:none;z-index:3}
+.obj{position:absolute;z-index:2;pointer-events:none;transform:scale(0);transition:transform .16s ease-in}
+.fin .obj{transform:scale(1) rotate(var(--r,0deg));transition:transform .55s cubic-bezier(.3,1.9,.5,1) var(--w,0s)}
+.hit .scr{animation:hit .34s linear}
+@keyframes hit{15%{transform:translate(-9px,7px) rotate(-.5deg)}35%{transform:translate(8px,-6px) rotate(.4deg)}55%{transform:translate(-5px,-3px)}78%{transform:translate(3px,2px)}}
+
+.deck{display:flex;flex-wrap:wrap;gap:16px 12px;margin-top:20px;align-items:stretch}
+.deck .go{flex:1.6 1 250px;font-size:22px}.deck .go>span{min-height:62px}
+.deck .lite{flex:1 1 110px}
+.space{flex:2.2 1 240px;position:relative;cursor:ew-resize}
+.space:active{transform:none;box-shadow:0 7px 0 var(--d),0 11px 0 rgba(29,11,63,.22)}
+.space>span{justify-content:space-between;direction:ltr;min-height:62px;padding:0 38px;color:var(--ink);background:#c9b1ff}
+.space input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;direction:ltr;touch-action:pan-y}
+.space i{position:absolute;top:7px;bottom:14px;width:16px;margin-left:-8px;border-radius:5px;background:var(--ink);pointer-events:none}
+.space:focus-within{outline:4px solid var(--ink);outline-offset:4px}
+/* moments: small keys that jump into the finished video */
+.mom{display:grid;gap:10px;margin-top:4px}.mom b{font:700 18px/1.4 var(--head)}
+.mom div{display:flex;flex-wrap:wrap;gap:14px 8px}
+.mom .k{font-size:16px;padding:2px 4px 7px;box-shadow:0 5px 0 var(--d)}.mom .k>span{min-height:42px;padding:0 13px}
+.mom .k:active,.mom .k.down{transform:translateY(5px);box-shadow:0 0 0 var(--d)}
+
+/* the name, typed on keys */
+.name{display:flex;gap:34px;direction:ltr;margin-top:34px;padding-bottom:12px}
+.name div{display:flex;gap:9px;flex:7}.name div+div{flex:6}
+.name .k{flex:1;padding:3px 4px 9px;font:700 clamp(30px,3.6vw,50px)/1 var(--pix)}.name .k>span{padding:0;min-height:clamp(46px,5.4vw,72px)}
+.p{--c:#ec6fb0;--f:#ff9fcd;--d:#a83878;--t:#1d0b3f}.n{--c:#5a27c4;--f:#7440e6;--d:#371089}
+
+.work{padding-block:clamp(52px,7vw,100px)}
+.two{background:var(--pink)}.two .pair{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.two .txt{order:2}
+.three{background:var(--ice)}
+.reel{background:var(--ink);color:#fff;padding-block:clamp(52px,7vw,100px)}
+.reel :focus-visible{outline-color:var(--gold)}
+.reel .in{display:grid;gap:24px}
+.reel .t{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 40px}
+.film{position:relative}.film video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#000}
+.film .k{position:absolute;inset:0;margin:auto;width:min(270px,64%);height:92px;font-size:25px}
+
+.how{background:var(--gold);padding-block:clamp(52px,7vw,96px)}
+ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,2.6vw,38px)}
+li{display:grid;align-content:start;justify-items:start}
+li img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:8px solid var(--ink);border-radius:16px}
+li .k{cursor:default;margin:-30px 20px 24px;position:relative;font-size:23px}
+li .k>span{padding:0 22px}
+.end{padding-block:clamp(56px,8vw,112px) clamp(56px,7vw,96px)}
+.end .in{display:grid;gap:18px;justify-items:center;text-align:center}
+#call{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;width:100%;margin-top:18px}
+#call .k{padding:4px 6px 13px;border-radius:15px;text-align:start}
+#call .k>span{justify-content:flex-start;gap:18px;padding:20px;border-radius:11px}
+#call svg{flex:none;width:68px;height:68px;fill:var(--mauve)}
+#call em{display:block;font:700 23px/1.4 var(--head)}#call small{display:block;font:600 15px/1.5 "IBM Plex Sans Arabic",Tahoma,sans-serif;direction:ltr;text-align:right;overflow-wrap:anywhere}
+.copy{margin-top:10px}
+footer{background:var(--ink);color:#fff;padding-block:22px;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 30px}
+@media(max-width:1080px){#call{grid-template-columns:minmax(0,1fr);max-width:520px}}
+@media(max-width:900px){
+/* on a phone the picture comes straight after the headline, the reading comes after it */
+.pair,.two .pair{grid-template-columns:minmax(0,1fr);gap:20px}.txt{display:contents}.stage{order:1}.txt p{order:2}.txt .mom{order:3}
+.name{flex-direction:column;gap:18px}.name div{flex:none}.name div+div{padding-inline:calc(100%/14)}
+ol{grid-template-columns:minmax(0,1fr);gap:34px}}
+@media(max-width:600px){nav{gap:0 15px;font-size:15px;padding-block:8px}nav b{font-size:20px}nav a:nth-of-type(2){display:none}
+.hero{padding-top:0}.scr{border-width:6px;border-radius:13px}.now{top:8px;right:8px;font-size:14px;padding:2px 10px}
+.deck{margin-top:16px;gap:16px 10px}.deck .go,.space{flex-basis:100%}.deck .go>span{min-height:58px}.space>span{min-height:50px}
+#call .k>span{gap:14px;padding:16px 14px}#call svg{width:56px;height:56px}#call small{font-size:14px}.name .k{padding:2px 3px 8px;border-radius:9px}.name .k>span{border-radius:6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hit .scr{animation:none}.obj,.fin .obj,.k{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="in"><nav><b>Mohamed Kenawy</b><a href="#work">الشغل</a><a href="#reel">الشوريل</a><a href="#contact">كلمني</a></nav></div></header>
+
+<main>
+<section class="hero"><div class="in">
+  <div class="pair">
+    <div class="txt"><h1>دوس <span class="k go word"><span>ENTER</span></span> واعمل المونتاج بنفسك</h1><p>أنا مونتير جيمنج، بحوّل التسجيل الخام لبداية تشد المشاهد. اللي قدامك ده التسجيل زي ما وصلني، وزرار واحد يوريك اتعمل فيه إيه.</p></div>
+    <div class="stage" data-clip="eggs" data-from="6.1" data-name="انترو حدث الأدمن" data-moments="البيض ينزل=6.2|البرق=10|الانفجار=11.2">
+      <img class="obj" src="dark.webp" alt="" style="width:18%;left:-5.5%;bottom:3%;--r:-9deg">
+      <img class="obj" src="rose.webp" alt="" style="width:12%;right:-4.5%;top:34%;--r:12deg;--w:.07s">
+    </div>
+  </div>
+  <div class="name" id="name" aria-hidden="true"></div>
+</div></section>
+
+<section class="work two" id="work"><div class="in pair">
+  <div class="txt"><h2>التاج والكيبورد</h2><p>التاج بينزل على راسه مع السلام، وبعدها الحيطة اللي وراه بتقلب كيبورد وتكتب ADMIN. دوسة واحدة تكسر الحيطة وتدخّلك اللعبة.</p><p>شغّل الصوت ودوس ENTER مرتين: هتسمع كلامه لوحده، وبعدين كلامه بالمؤثرات.</p></div>
+  <div class="stage" data-clip="keys" data-from="0.9" data-name="انترو الكيبورد" data-moments="التاج ينزل=0.9|الحيطة تقلب=4.4|يكتب ADMIN=7.9|دوسة ENTER=11.9"><img class="obj" src="crown.webp" alt="" style="width:23%;left:-5%;top:-15%;--r:-16deg"></div>
+</div></section>
+
+<section class="work three"><div class="in pair">
+  <div class="txt"><h2>البيضة اللي كسرت الشاشة</h2><p>بتنط من فوق راسه، تخبط في المايك، وتتكسر على الكاميرا. ومن ورا القشر بيبدأ الجيم بلاي.</p><p>مفيش قطعة عادية بين الكلام واللعب. النقلة نفسها هي النكتة.</p></div>
+  <div class="stage" data-clip="jump" data-from="4.2" data-name="انترو البيضة" data-moments="البيضة تنط=4.6|تكسر الشاشة=5.8|60 مليون=13"><img class="obj" src="egg.webp" alt="" style="width:12%;right:-4%;bottom:-7%;--r:18deg"></div>
+</div></section>
+
+<section class="reel" id="reel"><div class="in">
+  <div class="t"><h2>الشوريل</h2><p>التلات انتروهات ورا بعض في 25 ثانية.</p></div>
+  <div class="film"><video id="reelv" src="reel.mp4" poster="reel.jpg" playsinline preload="none"></video><button type="button" class="k go" id="reelgo"><span>شغّل الشوريل</span></button></div>
+</div></section>
+
+<section class="how" id="how"><div class="in">
+  <h2>هنشتغل إزاي؟</h2>
+  <ol>
+    <li><img src="step1.jpg" alt="الفيس كام والجيم بلاي الخام جنب بعض" loading="lazy" width="960" height="540"><span class="k lite"><span>ابعت</span></span><p>ابعتلي الفيس كام والجيم بلاي زي ما هما، ومعاهم فيديو عاجبك ستايله.</p></li>
+    <li><img src="step2.jpg" alt="اللقطة وهي بتتحول من خام لمونتاج" loading="lazy" width="960" height="540"><span class="k lite"><span>اتفرج</span></span><p>ببنيلك أول ثواني الفيديو: الفكرة والحركة والكلام والمؤثرات. بتتفرج وتقولي عايز تغيّر إيه.</p></li>
+    <li><img src="step3.jpg" alt="لحظة كسر جدار الكيبورد في الانترو النهائي" loading="lazy" width="960" height="540"><span class="k go"><span>انشر</span></span><p>بتستلم الفيديو النهائي 1080p و60 فريم، جاهز ترفعه على القناة.</p></li>
+  </ol>
+</div></section>
+
+<section class="end" id="contact"><div class="in">
+  <h2>دورك. عندك تسجيل خام؟</h2><p>ابعتلي حتة صغيرة من قناتك، وقولي عايز المشاهد يحس بإيه في أول 15 ثانية.</p>
+  <div id="call"></div>
+  <button type="button" class="k copy" id="copy"><span>انسخ الميل</span></button>
+</div></section>
+</main>
+<footer><div class="in"><bdi dir="ltr">Mohamed Kenawy</bdi><span>لقطات حمودي مستخدمة بإذن. الانتروهات دي نسخ تجريبية معمولة على تسجيلات حقيقية.</span></div></footer>
+
+<script>
+{
+const MAIL = 'mohamedkenawy55@icloud.com', $ = i => document.getElementById(i);
+// pixel icons, one character per pixel
+const ICON = {
+wa: `.....######.....
+...##########...
+..####....####..
+.###........###.
+.##..##......##.
+##..###.......##
+##..###.......##
+##...##.......##
+##...###..#...##
+##....#######.##
+.##....#####.##.
+.###....##..###.
+.#####....####..
+.############...
+####.######.....
+###.............`,
+ig: `...##########...
+.##############.
+.##..........##.
+##.........##.##
+##.........##.##
+##....####....##
+##...######...##
+##..##....##..##
+##..##....##..##
+##..##....##..##
+##...######...##
+##....####....##
+##............##
+.##..........##.
+.##############.
+...##########...`,
+mail: `................
+................
+.##############.
+################
+###..........###
+####........####
+##.###....###.##
+##...######...##
+##.....##.....##
+##............##
+##............##
+##............##
+################
+.##############.
+................
+................` };
+const svg = k => `<svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">${ICON[k].split('\n').map((r, y) => [...r.matchAll(/#+/g)].map(m => `<path d="M${m.index} ${y}h${m[0].length}v1h-${m[0].length}z"/>`).join('')).join('')}</svg>`;
+$('call').innerHTML = [['wa', 'واتساب', '+20 106 765 7422', 'https://wa.me/201067657422'], ['ig', 'انستجرام', '@mohamedkenawy___', 'https://www.instagram.com/mohamedkenawy___'], ['mail', 'الميل', MAIL, 'mailto:' + MAIL]]
+  .map(([k, t, s, u]) => `<a class="k lite" href="${u}" target="_blank" rel="noopener"><span>${svg(k)}<span><em>${t}</em><small>${s.replace('@icloud', '<wbr>@icloud')}</small></span></span></a>`).join('');
+$('copy').onclick = async () => { const s = $('copy').firstChild; try { await navigator.clipboard.writeText(MAIL); s.textContent = 'الميل اتنسخ'; } catch { s.textContent = 'مانفعش، انسخه من فوق'; } setTimeout(() => { s.textContent = 'انسخ الميل'; }, 2200); };
+
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, all = [], W = 1280, H = 720, N = 32, M = 18, DUR = 620;
+const inks = ['#ffb62e', '#ff6f1a', '#ff9fcd', '#9fdcff', '#5c2fb8', '#fff'];
+$('name').innerHTML = ['MOHAMED', 'KENAWY'].map((w, j) => `<div>${[...w].map((c, i) => `<span class="k ${['n', '', 'p', ''][(i + j * 2) % 4]}" data-c="${c}"><span>${c}</span></span>`).join('')}</div>`).join('');
+const letters = [...document.querySelectorAll('#name .k')], tap = o => { o.classList.add('down'); setTimeout(() => o.classList.remove('down'), 140); };
+const type = () => { if (!calm) letters.forEach((o, i) => setTimeout(tap, 260 + i * 55, o)); };
+let AC;
+document.querySelectorAll('.stage').forEach((box, n) => {
+  const k = box.dataset.clip, from = +box.dataset.from, name = box.dataset.name;
+  box.insertAdjacentHTML('afterbegin', `<div class="shot"><div class="scr"><video src="${k}.mp4" muted playsinline preload="${n ? 'none' : 'auto'}"></video><canvas width="${W}" height="${H}" role="img" aria-label="${name}"></canvas><div class="bar"></div><div class="now" aria-live="polite"></div></div><canvas class="fx" width="900" height="600"></canvas></div>
+  <div class="deck"><button type="button" class="k go" id="enter-${k}"><span></span></button>
+  <label class="k space"><span><bdi>بعد</bdi><bdi>قبل</bdi></span><i></i><input type="range" id="cut-${k}" min="0" max="100" step=".5" value="0" aria-label="اسحب بين قبل وبعد، ${name}"></label>
+  <button type="button" class="k lite" id="snd-${k}" aria-pressed="false"><span>الصوت</span></button><button type="button" class="k lite" id="play-${k}"><span></span></button></div>`);
+  const q = s => box.querySelector(s), shot = q('.shot'), scr = q('.scr'), v = q('video'), g = q('.scr canvas').getContext('2d'), fxc = q('.fx'), fx = fxc.getContext('2d'), bar = q('.bar'), now = q('.now');
+  box.querySelectorAll(':scope>.obj').forEach(o => shot.append(o));
+  const enter = q('.go'), range = q('input'), thumb = q('.space i'), snd = q('#snd-' + k), play = q('#play-' + k), still = new Image();
+  const me = { box, v, cut: 0, held: calm, seen: false, touched: false }; all.push(me);
+  let wipe = null, voice, effects, want = from;
+  const order = Array.from({ length: N * M }, (_, i) => Math.hypot((i % N - N / 2 + .5) / N, ((i / N | 0) - M / 2 + .5) / M) * .95 + Math.random() * .3);
+
+  // one file holds both versions (raw above, finished below), so they stay on the same frame
+  const part = (src, y, x, w) => { if (w > 0) g.drawImage(src, x, y, w, H, x, 0, w, H); };
+  const paint = () => {
+    const src = v.readyState > 1 ? v : still.naturalWidth ? still : null; if (!src) return;
+    if (wipe) {
+      const p = (performance.now() - wipe.t) / DUR, a = wipe.to ? H : 0;
+      part(src, H - a, 0, W); g.save(); g.beginPath(); const edge = [];
+      order.forEach((o, i) => { const x = i % N * W / N, y = (i / N | 0) * H / M; if (o < p) g.rect(x, y, W / N, H / M); else if (o < p + .09) edge.push([x, y, i]); });
+      g.clip(); part(src, a, 0, W); g.restore();
+      for (const [x, y, i] of edge) { g.fillStyle = inks[i * 7 % inks.length]; g.fillRect(x, y, W / N, H / M); }
+      if (p >= 1.05) wipe = null; if (v.paused) requestAnimationFrame(paint);
+      return;
+    }
+    const x = Math.round(W * me.cut / 100); part(src, H, 0, x); part(src, 0, x, W - x);
+  };
+  const gains = () => { if (effects) effects.gain.setTargetAtTime(Math.min(1, me.cut / 50), AC.currentTime, .03); };
+  const show = () => {
+    const c = me.cut, mid = c > 0 && c < 100, fin = c >= 50;
+    range.value = c; thumb.style.left = `calc(18px + (100% - 36px)*${c / 100})`; bar.style.display = mid ? 'block' : 'none'; bar.style.left = c + '%';
+    box.classList.toggle('fin', fin); const t = mid ? 'قبل وبعد' : fin ? 'بعد المونتاج' : 'التسجيل الخام'; if (now.textContent !== t) now.textContent = t;
+    enter.firstChild.innerHTML = `<bdi class="e">ENTER</bdi> ${fin ? 'رجّعه خام' : 'شغّل المونتاج'}`; gains(); paint();
+  };
+  const burst = () => {
+    const P = Array.from({ length: 80 }, (_, i) => { const a = Math.random() * 6.283, s = 5 + Math.random() * 13; return [450, 300, Math.cos(a) * s * 1.5, Math.sin(a) * s - 3, 7 + Math.random() * 15, inks[i % inks.length]]; }); let t0, last;
+    const step = t => { t0 ??= t; const d = Math.min(3, (t - (last ?? t)) / 16.7); last = t; fx.clearRect(0, 0, 900, 600); if (t - t0 > 1000) return;
+      fx.globalAlpha = Math.min(1, (1000 - t + t0) / 300); for (const o of P) { o[0] += o[2] * d; o[1] += o[3] * d; o[3] += .55 * d; o[2] *= 1 - .015 * d; fx.fillStyle = o[5]; fx.fillRect(o[0], o[1], o[4], o[4]); } requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  me.press = () => {
+    const to = me.cut < 50; me.cut = to ? 100 : 0; tap(enter);
+    if (!calm) { wipe = { t: performance.now(), to }; if (to) { burst(); if (!n) type(); box.classList.remove('hit'); void box.offsetWidth; box.classList.add('hit'); } }
+    show();
+  };
+  const slide = c => { me.touched = true; wipe = null; me.cut = Math.max(0, Math.min(100, c)); show(); };
+  const loop = () => { paint(); if (!v.paused) requestAnimationFrame(loop); };
+  const names = () => { play.firstChild.textContent = v.paused ? 'شغّل' : 'وقّف'; snd.setAttribute('aria-pressed', String(!v.muted)); };
+  me.sync = () => { if (me.seen && !me.held) v.play().catch(() => {}); else v.pause(); }; me.names = names;
+  me.jump = t => {
+    me.touched = true; me.held = false; want = t; if (v.readyState) v.currentTime = t; else v.load();
+    if (me.cut < 100) { if (me.cut < 50) me.press(); else { me.cut = 100; show(); } }
+    const b = scr.getBoundingClientRect(); if (b.top < 0 || b.bottom > innerHeight) scr.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
+    v.play().catch(() => {});
+  };
+  const mom = document.createElement('div'); mom.className = 'mom'; mom.innerHTML = '<b>روح للحظة</b><div></div>';
+  box.dataset.moments.split('|').forEach((s, i) => { const [t, at] = s.split('='), b = document.createElement('button'), f = document.createElement('span'); b.type = 'button'; b.className = 'k lite'; b.id = `go-${k}-${i}`; f.textContent = t; b.append(f); b.onclick = () => me.jump(+at); mom.lastChild.append(b); });
+  box.parentElement.querySelector('.txt').append(mom);
+
+  enter.onclick = () => { me.touched = true; me.press(); };
+  range.addEventListener('input', () => slide(+range.value));
+  play.onclick = () => { me.held = !v.paused; me.sync(); };
+  snd.onclick = () => {
+    const on = v.muted;
+    if (on && !voice) {                                  // left channel is the voice, right channel the effects: both go to the middle
+      AC ??= new (window.AudioContext || window.webkitAudioContext)(); const s = AC.createMediaElementSource(v), cut = AC.createChannelSplitter(2);
+      voice = AC.createGain(); effects = AC.createGain(); for (const x of [voice, effects]) { x.channelCount = 1; x.channelCountMode = 'explicit'; x.connect(AC.destination); }
+      voice.gain.value = .9; effects.gain.value = Math.min(1, me.cut / 50); s.connect(cut); cut.connect(voice, 0); cut.connect(effects, 1);
+    }
+    if (AC) AC.resume(); all.forEach(o => { o.v.muted = true; o.names(); }); v.muted = !on; if (on) { me.held = false; me.sync(); } names();
+  };
+  let down = null;                                       // on the picture: a tap is ENTER, a drag moves the line
+  scr.addEventListener('pointerdown', e => { down = { x: e.clientX, drag: false }; });
+  scr.addEventListener('pointermove', e => { if (!down) return; if (!down.drag && Math.abs(e.clientX - down.x) > 8) { down.drag = true; scr.setPointerCapture(e.pointerId); } if (down.drag) { const b = scr.getBoundingClientRect(); slide((e.clientX - b.left) / b.width * 100); } });
+  scr.addEventListener('pointerup', () => { if (down && !down.drag) { me.touched = true; me.press(); } down = null; }); scr.addEventListener('pointercancel', () => { down = null; });
+
+  still.onload = paint; still.src = k + '.jpg';
+  v.addEventListener('loadedmetadata', () => { v.currentTime = want; });
+  v.addEventListener('ended', () => { v.currentTime = from; me.sync(); });
+  v.addEventListener('play', () => { names(); loop(); }); v.addEventListener('pause', names); v.addEventListener('seeked', paint);
+  if (calm) me.cut = 100;
+  names(); show();
+  let shown = false;
+  new IntersectionObserver(e => {
+    me.seen = e[e.length - 1].isIntersecting; me.sync();
+    if (me.seen && !shown && !calm) { shown = true; setTimeout(() => { if (!me.touched && me.cut === 0) me.press(); }, n ? 1500 : 2100); }   // the key goes down once by itself, to show what it does
+  }, { threshold: .5 }).observe(scr);
+});
+letters.forEach(o => o.addEventListener('pointerdown', () => tap(o)));
+addEventListener('keydown', e => {                       // the real keyboard works too: ENTER edits, letters press the name
+  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key.length === 1) letters.filter(o => 'Key' + o.dataset.c === e.code).forEach(tap);
+  if (e.key !== 'Enter' || document.activeElement !== document.body) return;
+  const o = all.find(o => o.seen); if (o) { e.preventDefault(); o.touched = true; o.press(); }
+});
+const rv = $('reelv'); $('reelgo').onclick = () => rv.play();
+rv.addEventListener('play', () => { $('reelgo').hidden = true; $('reelgo').style.display = 'none'; rv.controls = true; all.forEach(o => { o.v.muted = true; o.names(); }); });
+}
+</script>
+</body>
+</html>
