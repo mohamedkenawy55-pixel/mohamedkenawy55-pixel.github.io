@@ -109,15 +109,15 @@ li b{display:block;margin:20px 0 6px;font-weight:800;font-stretch:125%;font-size
 .end h2{font-size:clamp(50px,11.6vw,214px)}
 .end .low{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:34px clamp(30px,5vw,90px);margin-top:clamp(32px,4.4vw,70px);align-items:start}
 .end .low p{font-size:clamp(18px,1.5vw,22px);line-height:1.5}
-#call{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px 16px}
-#call .k{grid-column:span 2;padding:4px 6px 12px;border-radius:12px}#call .wa{grid-column:1/-1}#call .ig,#call .mail{grid-column:span 3}
+#call{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+#call .k{padding:4px 6px 12px;border-radius:12px}
 #call .k>span{justify-content:flex-start;gap:16px;padding:14px 16px;border-radius:8px}
 #call svg{flex:none;width:54px;height:54px;padding:9px;border-radius:6px;background:#000;fill:#fff}
 #call em{display:block;font-style:normal;font-weight:800;font-stretch:112%;font-size:19px;line-height:1.35}#call small{display:block;font-size:15px;font-weight:500;line-height:1.4;overflow-wrap:anywhere}
-#call .wa svg{width:104px;height:104px;padding:15px;border-radius:9px}#call .wa em{font-size:clamp(28px,3vw,44px);line-height:1.15}#call .wa small{font-size:20px}
-#call #copy{grid-column:4/-1;padding:3px 5px 9px;font-size:15px}#copy>span{justify-content:center!important;min-height:40px;padding:0 14px!important}
+#copy>span{justify-content:center!important}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 30px;padding-block:22px;background:var(--ink);color:var(--light);font-size:15px}
 
+@media(max-width:1260px){.end .low{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:1100px) and (min-width:801px){.works button span{display:none}.works button{width:84px}}
 @media(max-width:800px){
 /* on a phone: headline, the whole picture, the key under the thumb */
@@ -132,7 +132,7 @@ nav{position:static;padding-block:6px;gap:min(18px,4vw);font-size:min(16px,4.2vw
 .full .t,.end .low{grid-template-columns:minmax(0,1fr)}
 .film{aspect-ratio:auto;max-height:none}.film video{aspect-ratio:16/9;height:auto}.film .over{position:static;padding:26px var(--gut) 44px;background:none}.film.on .over{display:none}
 ol{grid-template-columns:minmax(0,1fr);gap:40px}
-#call .ig,#call .mail,#call #copy{grid-column:1/-1}#call .wa svg{width:84px;height:84px;padding:12px}#call .mail small{font-size:min(15px,3.7vw);white-space:nowrap}}
+#call{grid-template-columns:minmax(0,1fr)}#call #copy{padding:3px 5px 9px;font-size:15px}#copy>span{min-height:40px;padding:0 14px!important}#call .mail small{font-size:min(15px,3.7vw);white-space:nowrap}}
 @media(min-width:801px){.edit .talk{opacity:0;transform:translateY(24px)}h1{transition:opacity .25s}.mix h1{opacity:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.k,.talk,.shade{transition:none}}
 </style>
