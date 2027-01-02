@@ -93,6 +93,11 @@ h1{font-size:clamp(44px,min(7.3vw,11.5svh),132px)}h1 span{display:block}
 .long u{position:absolute;bottom:-14px;top:30px;left:var(--gut);width:4px;background:var(--ink)}.long u::before{content:"";position:absolute;top:-2px;left:-8px;border:10px solid transparent;border-top:14px solid var(--ink)}
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.long u{animation:run linear both;animation-timeline:view();animation-range:cover 18% cover 82%}@keyframes run{to{left:calc(100% - 6px)}}}}
 
+.vids{list-style:none;margin:0;padding:0;width:100%}
+.vids a{position:relative;display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:44px;font-weight:700;line-height:1.25;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.vids time{font-weight:500;font-variant-numeric:tabular-nums}
+@media(hover:hover){.vids a:hover{text-decoration-thickness:4px}}
+
 .reel{padding:0;background:var(--ink);color:var(--light)}
 .film{position:relative;aspect-ratio:16/9;max-height:100svh;width:100%;overflow:hidden}.film video{display:block;width:100%;height:100%;object-fit:cover;background:#000}.film video[controls]{object-fit:contain}
 .film .over{position:absolute;inset:auto 0 0;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px;padding:120px var(--gut) clamp(22px,3.4vw,52px);background:linear-gradient(to top,rgba(12,8,5,.8),transparent)}
@@ -152,7 +157,7 @@ ol{grid-template-columns:minmax(0,1fr);gap:40px}
 </section>
 
 <section class="full" id="full">
-  <div class="t"><h2>I edit the whole video</h2><div><p>Send me all your footage and I edit the full video, from the first second to the last. The clips above are just a taste.</p><p>Want to watch a whole one? Message me and I'll send you its YouTube link.</p><a class="k go" href="https://wa.me/201067657422?text=Hi%20Mohamed%2C%20can%20I%20see%20a%20full%20video%20you%20edited%3F" target="_blank" rel="noopener"><span>Ask for a full video</span></a></div></div>
+  <div class="t"><h2>I edit the whole video</h2><div><p>Send me all your footage and I edit the full video, from the first second to the last. The clips above are just a taste.</p><p>Want to watch a whole one? Here are six I edited for Hamode, on YouTube.</p><ul class="vids"><li><a href="https://www.youtube.com/watch?v=fu6IG13J3vw" target="_blank" rel="noopener"><span>Hiding from the killer</span><time>11:17</time><span class="vh"> on YouTube</span></a></li><li><a href="https://www.youtube.com/watch?v=O_mLP63oF-Y" target="_blank" rel="noopener"><span>From zero to the top of the keyboard map</span><time>11:50</time><span class="vh"> on YouTube</span></a></li><li><a href="https://www.youtube.com/watch?v=cHpo2vuJkCs" target="_blank" rel="noopener"><span>Building all the way to the moon</span><time>14:54</time><span class="vh"> on YouTube</span></a></li><li><a href="https://www.youtube.com/watch?v=t8-cQ_ldXww" target="_blank" rel="noopener"><span>First time in the jump map with Ahmed</span><time>8:53</time><span class="vh"> on YouTube</span></a></li><li><a href="https://www.youtube.com/watch?v=H2FtPnO4NIg" target="_blank" rel="noopener"><span>Jumping for eggs with Ahmed</span><time>9:29</time><span class="vh"> on YouTube</span></a></li><li><a href="https://www.youtube.com/watch?v=G65aK4i7BB8" target="_blank" rel="noopener"><span>First try at the egg-breaking map</span><time>12:12</time><span class="vh"> on YouTube</span></a></li></ul></div></div>
   <div class="long" aria-hidden="true"><div class="tag"><span>The start</span><span>Everything after it, edited too</span></div><svg id="long" viewBox="0 0 1200 180" preserveAspectRatio="none"></svg><u></u></div>
 </section>
 
@@ -174,7 +179,7 @@ ol{grid-template-columns:minmax(0,1fr);gap:40px}
   <div class="low"><p>Tell me what it's about and send me the footage. I edit the full video.</p><div id="call"></div></div>
 </section>
 </main>
-<footer><span translate="no">Mohamed Kenawy</span><span>Hamode footage used with permission. The clips here are test edits made on real recordings.</span></footer>
+<footer><span translate="no">Mohamed Kenawy</span><span>Hamode footage used with permission. The short clips here are test edits made on real recordings.</span></footer>
 
 <script>
 {
