@@ -2,14 +2,14 @@
 <html lang="en" data-spots=".hero,#full,#reel">
 <head>
 <meta charset="utf-8">
-<title>Mohamed Kenawy | Video editor</title>
+<title>Mohamed Kenawy | Independent video editor</title>
 <meta name="claude:search" content="Portfolio of Mohamed Kenawy, who edits full videos. The raw recording fills the screen until the visitor presses ENTER, then the whole screen turns into the edit. Below it an edit timeline with voice and effects tracks switches between three intros. Then full-video editing, a showreel, how we work, and WhatsApp, Instagram and email.">
-<meta name="description" content="Mohamed Kenawy edits full videos, from the first second to the last. Hit ENTER and watch raw footage turn into the edit.">
+<meta name="description" content="Mohamed Kenawy is an independent video editor for YouTube. Full edits, from the first second to the last. Hit ENTER and watch raw footage turn into the edit.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0e0b08">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mohamed Kenawy | Video editor">
+<meta property="og:title" content="Mohamed Kenawy | Independent video editor">
 <meta property="og:description" content="I edit full videos, from the first second to the last. Hit ENTER to see raw footage turn into the edit.">
 <meta property="og:url" content="https://mohamedkenawy55-pixel.github.io/v2/">
 <meta property="og:image" content="https://mohamedkenawy55-pixel.github.io/v2/share.jpg">
@@ -202,15 +202,95 @@ li,li:nth-child(2){grid-template-columns:minmax(0,1fr);gap:16px}li:nth-child(2) 
 dialog{width:100vw}.scr{border-radius:0}.un{padding:0 var(--gut)}}
 @media(min-width:600px) and (max-width:1000px){.vids{display:grid;grid-template-columns:1fr 1fr;gap:34px 20px}.vid,.vid:nth-child(n){grid-column:auto}.vid:nth-child(1){grid-column:1/-1}.vid:nth-child(6){grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.k,.talk h1,.shade,.pic img,.pl{transition:none}}
+
+/* V11. One idea runs through the page: the cut line. It opens the hero, turns raw into edit while you scroll, and uncovers every picture */
+.top b small{margin-left:12px;font-weight:500;font-stretch:100%;font-size:15px;letter-spacing:0;color:#d9ccb6}
+.top a:not(.k){position:relative}.top a:not(.k):hover{text-decoration:none}
+.top a:not(.k)::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:3px;background:var(--amber);transform:scaleX(0);transform-origin:100% 0;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.top a:not(.k):hover::after,.top a[aria-current]::after{transform:scaleX(1);transform-origin:0 0}
+#gone{position:absolute;left:0;right:0;bottom:0;height:2px;transform:scaleX(0);transform-origin:0 0;background:var(--amber)}
+.k{translate:0 0;transition:transform .07s,box-shadow .07s,translate .28s cubic-bezier(.2,.8,.2,1)}
+.hero{overflow-x:clip}
+#sweep{position:absolute;z-index:4;inset:0;pointer-events:none;visibility:hidden}#sweep::before{content:"";position:absolute;inset-block:0;left:0;width:4px;background:#fff}
+@media(prefers-reduced-motion:no-preference){
+.stage{animation:cutin 1.05s cubic-bezier(.65,0,.15,1) both .12s}@keyframes cutin{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+#sweep{animation:sweep 1.05s cubic-bezier(.65,0,.15,1) both .12s}@keyframes sweep{from{visibility:visible;transform:none}99%{visibility:visible}to{transform:translateX(100%);visibility:hidden}}
+.top{animation:drop .6s cubic-bezier(.16,1,.3,1) both .75s}@keyframes drop{from{translate:0 -100%}}
+.dock{animation:show .6s both 1s}}
+
+.craft{padding:0}
+.craft .open{display:grid;align-content:center;min-height:min(74svh,760px);padding:90px var(--gut) 60px}
+.craft .open h2{font-size:clamp(40px,7.2vw,136px);max-width:13ch}
+.craft .open p{margin-top:24px;max-width:46ch;font-size:clamp(18px,1.5vw,22px);line-height:1.5;color:#e6dccb}
+.shots{display:grid;gap:44px;padding-inline:var(--gut)}
+.shot{margin:0}.two{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:6px;background:#000}
+.two img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}.two .ed{clip-path:inset(0 50% 0 0)}
+.shot h3{margin:18px 0 8px;font-size:clamp(28px,4.3vw,78px);font-weight:800;font-stretch:125%;line-height:1;letter-spacing:-.035em;text-wrap:balance}
+.shot figcaption p{max-width:40ch;font-size:clamp(17px,1.45vw,22px);line-height:1.5;color:#efe5d4}
+#blade{display:none}
+.craft:not(.live) .two::before{content:"";position:absolute;z-index:1;inset-block:0;left:calc(50% - 2px);width:4px;background:#fff}
+.live .track{height:460svh}.live .pinned{position:sticky;top:0;height:100svh;overflow:hidden;background:#000}
+.live .shots{display:block;padding:0}.live .shot{position:absolute;inset:0;background:#000}.live .two{position:absolute;inset:0;aspect-ratio:auto;border-radius:0}
+.live .two::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(10,7,5,.55),transparent 16%),linear-gradient(to top,rgba(10,7,5,.92),rgba(10,7,5,.35) 34%,transparent 58%)}
+.live figcaption{position:absolute;left:var(--gut);right:var(--gut);bottom:clamp(30px,6svh,72px)}.live .shot h3{margin:0 0 12px;max-width:15ch}
+.live #blade{position:absolute;inset:0;display:block;text-decoration:none;pointer-events:none;font-weight:700;font-size:18px}
+#blade::before{content:"";position:absolute;inset-block:0;left:-2px;width:4px;background:#fff}
+#blade span{position:absolute;top:84px;padding:4px 12px;border-radius:4px;background:#0e0b08}#blade span:first-child{right:calc(100% + 16px)}#blade span:last-child{left:16px}
+
+.lead h2{font-size:clamp(40px,6.2vw,116px)}
+.pic{isolation:isolate}.pic::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--x,50%) var(--y,50%),rgba(255,226,178,.42),transparent 42%);mix-blend-mode:soft-light}
+.pl{z-index:2;translate:var(--px,0) var(--py,0);transition:translate .35s cubic-bezier(.2,.8,.2,1),transform .08s,box-shadow .08s,background .15s}
+.vid{transition:opacity .3s}.cap .part{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 18px;margin-top:8px;color:#e6dccb}
+.part u{text-decoration:none;font-weight:700;color:var(--light);background:linear-gradient(var(--amber),var(--amber)) 0 100%/100% 2px no-repeat;transition:background-size .3s cubic-bezier(.2,.8,.2,1)}
+@media(hover:hover){.vids:has(.vid:hover) .vid:not(:hover){opacity:.5}.vid:hover .pic::after{opacity:1}.vid:hover strong{text-decoration:none}.vid:hover .part u{animation:under .45s cubic-bezier(.2,.8,.2,1)}@keyframes under{from{background-size:0 2px}}}
+.ask{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:clamp(50px,6vw,96px)}
+.ask p{max-width:24ch;font-weight:800;font-stretch:118%;font-size:clamp(25px,2.9vw,50px);letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
+.ask .k>span{min-height:62px;padding:0 26px;font-size:19px}
+
+.do{padding-block:clamp(64px,8vw,130px) clamp(56px,7vw,110px);overflow-x:clip}
+.do>h2{font-size:clamp(40px,6.2vw,116px)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);margin-top:clamp(30px,4vw,64px)}
+.sk{padding:22px 0}.sk h3{margin:0 0 8px;font-size:clamp(27px,3.5vw,62px);font-weight:800;font-stretch:122%;line-height:1.02;letter-spacing:-.03em}
+.sk p{max-width:42ch;font-size:clamp(17px,1.35vw,21px);line-height:1.5;color:#e6dccb}
+.sk .see{margin-bottom:16px}.see{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--room)}
+.win{display:none}
+@media(min-width:1001px){.cols.on{grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(30px,5vw,90px)}.cols.on .sk{min-height:30svh;display:grid;align-content:center;opacity:.34;transition:opacity .35s}.cols.on .sk.now{opacity:1}.cols.on .sk .see{display:none}
+.cols.on .win{display:block;position:sticky;top:calc(50svh - 15vw);align-self:start;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:var(--room)}
+.win .see{position:absolute;inset:0;height:100%;border-radius:0;clip-path:inset(0 100% 0 0);transition:clip-path .6s cubic-bezier(.65,0,.15,1)}.win .see.now{clip-path:inset(0);z-index:1}.win .see.was{clip-path:inset(0)}}
+
+.film{aspect-ratio:auto;max-height:none;overflow:visible}
+.scrn{position:relative;aspect-ratio:16/9;max-height:100svh;width:100%;overflow:hidden;background:#000}
+.scrn::before,.scrn::after{content:"";position:absolute;z-index:1;left:0;right:0;height:10%;background:#000;transition:transform .7s cubic-bezier(.65,0,.15,1);pointer-events:none}.scrn::before{top:0;transform-origin:0 0}.scrn::after{bottom:0;transform-origin:0 100%}
+.on .scrn::before,.on .scrn::after{transform:scaleY(0)}
+#reelgo{position:absolute;z-index:3;left:50%;top:50%;margin:-52px 0 0 -52px;width:104px;height:104px;--h:9px;padding:4px 6px 12px;border-radius:14px;transition:transform .07s,box-shadow .07s,translate .28s cubic-bezier(.2,.8,.2,1),scale .45s cubic-bezier(.65,0,.15,1),opacity .3s,visibility .45s}
+#reelgo>span{min-height:0;padding:0;border-radius:10px}#reelgo svg{width:38px;fill:#1b1006;shape-rendering:crispEdges}
+.on #reelgo{scale:2.4;opacity:0;visibility:hidden}
+.film .over{z-index:2;pointer-events:none;padding-bottom:calc(5.7vw + 20px);transition:opacity .35s,visibility .35s}.film.on .over{display:flex;opacity:0;visibility:hidden}
+.film h2{font-size:clamp(44px,10vw,190px)}
+.vel{overflow:hidden}
+.line-mask{padding-bottom:.16em;margin-bottom:-.16em}
+
+@media(max-width:1000px){
+.top b small{display:none}#gone{bottom:-1px}.stage{z-index:0}#sweep{bottom:auto;top:62px;height:56.25vw}
+.craft .open{min-height:0;padding:70px var(--gut) 44px}
+.live .track{height:400svh}.live .pinned{background:var(--ink)}.live .shot{background:var(--ink)}
+.live .pinned{--y:max(66px,calc((100svh - min(100vw,58svh) - 170px)*.45))}.live .two{inset:var(--y) 0 auto;aspect-ratio:auto;height:min(100vw,58svh);width:100%}.live .two::after{background:linear-gradient(to top,var(--ink),transparent 22%)}
+.live #blade{inset:var(--y) 0 auto;height:min(100vw,58svh)}#blade span{top:14px;font-size:16px}
+.live figcaption{bottom:auto;top:calc(var(--y) + min(100vw,58svh) + 10px)}.live .shot h3{font-size:min(9.6vw,46px)}
+.film .over{padding:20px var(--gut) 10px}.film.on .over{opacity:1;visibility:visible}#reelgo{width:84px;height:84px;margin:-42px 0 0 -42px}#reelgo svg{width:30px}
+.sk{padding:18px 0 26px}.ask .k{flex:1 1 auto}}
+@media(min-width:600px) and (max-width:1000px){.cols>div:first-child{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}.live .pinned{--y:max(66px,calc((100svh - 62.5vw - 190px)*.45))}.live .two,.live #blade{height:min(62.5vw,58svh)}.live figcaption{top:calc(var(--y) + min(62.5vw,58svh) + 16px)}}
+@media(prefers-reduced-motion:reduce){.k,.pl,.pic::after,.win .see,.scrn::before,.scrn::after,#reelgo,.film .over,.top a::after{transition:none!important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#full">Skip the video</a>
-<nav class="top" id="top" aria-label="Sections"><b translate="no">Mohamed Kenawy</b><a href="#full">Videos</a><a href="#reel">Showreel</a><a href="#how">How it works</a><a class="k go" href="#contact"><span>Hire me</span></a></nav>
+<nav class="top" id="top" aria-label="Sections"><b><span translate="no">Mohamed Kenawy</span><small>Independent video editor</small></b><a href="#full">Videos</a><a href="#skills">What I do</a><a href="#reel">Showreel</a><a href="#how">How it works</a><a class="k go mag" href="#contact"><span>Hire me</span></a><i id="gone" aria-hidden="true"></i></nav>
 <main>
 <section class="hero" id="work" aria-label="Work">
-  <div class="talk"><h1><span><i>From raw</i></span> <span><i>footage to</i></span> <span><i>videos people</i></span> <span><i>can’t stop</i></span> <span><i>watching</i></span></h1><p class="sub">I edit full videos for YouTube: the cut, the story, the sound and the motion graphics.</p><div class="acts"><a class="k go" href="#contact"><span>Let’s work together</span></a><a class="k" href="#full"><span>Watch my work</span></a></div></div>
+  <div class="talk"><h1><span><i>From raw</i></span> <span><i>footage to</i></span> <span><i>videos people</i></span> <span><i>can’t stop</i></span> <span><i>watching</i></span></h1><p class="sub">I’m an independent video editor. I cut full YouTube videos: story, pacing, sound and motion graphics.</p><div class="acts"><a class="k go mag" href="#contact"><span>Let’s work together</span></a><a class="k" href="#full"><span>Watch my work</span></a></div></div>
   <div class="stage" id="stage"><div class="fit"><img id="still" src="../eggs.jpg" alt="" width="1280" height="1440"><video id="v" muted playsinline preload="auto" aria-label="Before and after of an edited intro"></video><canvas id="over" width="1280" height="720"></canvas></div><div class="bar" id="bar"></div><div class="shade"></div><div class="ends" aria-hidden="true"><span>Edit</span><span>Raw</span></div></div>
+  <i id="sweep" aria-hidden="true"></i>
   <div class="press"><div class="pair"><button type="button" class="k" id="play"><span>Pause</span></button><button type="button" class="k" id="halves"><span>Compare</span></button></div>
     <button type="button" class="k go" id="enter"><span><i>ENTER</i><em style="font-style:normal" id="what">See the edit</em></span></button><p id="line" aria-live="polite">This is the raw recording. Hit ENTER to see the edit.</p></div>
   <div class="dock"><div class="works" id="works" role="group" aria-label="Choose a video"></div>
@@ -219,15 +299,37 @@ dialog{width:100vw}.scr{border-radius:0}.un{padding:0 var(--gut)}}
   <canvas id="glow" width="16" height="9" aria-hidden="true"></canvas>
 </section>
 
+<section class="craft" id="craft" aria-labelledby="crafth">
+  <div class="open"><h2 id="crafth">Same footage. Completely different experience.</h2><p>Three real recordings, before and after my edit.</p></div>
+  <div class="track"><div class="pinned"><div class="shots">
+    <figure class="shot"><div class="two"><img src="raw1.webp" alt="Raw camera recording of a creator at a microphone" loading="lazy" width="1600" height="900"><img class="ed" src="edit1.webp" alt="The same moment edited: glowing brick eggs and lightning around the creator" loading="lazy" width="1600" height="900"></div><figcaption><h3>Effects land on the words</h3><p>Every egg, spark and flash is timed to the line being said.</p></figcaption></figure>
+    <figure class="shot"><div class="two"><img src="raw2.webp" alt="Raw camera recording of the creator talking" loading="lazy" width="1600" height="900"><img class="ed" src="edit2.webp" alt="The same moment edited: a wall of keyboard keys spells ADMIN and ENTER lights up" loading="lazy" width="1600" height="900"></div><figcaption><h3>You see what you hear</h3><p>The line is about an admin keyboard, so the wall types it and hits ENTER.</p></figcaption></figure>
+    <figure class="shot"><div class="two"><img src="raw3.webp" alt="Raw camera recording of the creator smiling" loading="lazy" width="1600" height="900"><img class="ed" src="edit3.webp" alt="The same moment edited: a 3D egg flies at the camera" loading="lazy" width="1600" height="900"></div><figcaption><h3>The story jumps at you</h3><p>An egg leaps at the camera, cracks the screen, and the game starts behind it.</p></figcaption></figure>
+  </div><div id="blade" aria-hidden="true"><span>Edit</span><span>Raw</span></div></div></div>
+</section>
+
 <section class="full" id="full">
-  <div class="lead"><h2>Six full videos, 1.5 million views</h2><p>I edited all of them for Hamode, a YouTube channel with 1.36 million subscribers.</p></div>
-  <div class="vids"><a class="vid" href="https://www.youtube.com/watch?v=fu6IG13J3vw" target="_blank" rel="noopener" data-id="fu6IG13J3vw"><span class="pic"><img src="fu6IG13J3vw.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>Hiding from the killer</strong><span><b>523K views</b>Fortnite<time>11:17</time></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=O_mLP63oF-Y" target="_blank" rel="noopener" data-id="O_mLP63oF-Y"><span class="pic"><img src="O_mLP63oF-Y.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>From zero to the top of the keyboard map</strong><span><b>497K views</b>Fortnite<time>11:50</time></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=cHpo2vuJkCs" target="_blank" rel="noopener" data-id="cHpo2vuJkCs"><span class="pic"><img src="cHpo2vuJkCs.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>Building all the way to the moon</strong><span><b>227K views</b>Roblox<time>14:54</time></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=t8-cQ_ldXww" target="_blank" rel="noopener" data-id="t8-cQ_ldXww"><span class="pic"><img src="t8-cQ_ldXww.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>First time in the jump map with Ahmed</strong><span><b>131K views</b>Fortnite<time>8:53</time></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=H2FtPnO4NIg" target="_blank" rel="noopener" data-id="H2FtPnO4NIg"><span class="pic"><img src="H2FtPnO4NIg.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>Jumping for eggs with Ahmed</strong><span><b>91K views</b>Fortnite<time>9:29</time></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=G65aK4i7BB8" target="_blank" rel="noopener" data-id="G65aK4i7BB8"><span class="pic"><img src="G65aK4i7BB8.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>First try at the egg-breaking map</strong><span><b>55K views</b>Fortnite<time>12:12</time></span></span></a></div>
+  <div class="lead"><h2>Six full videos, 1.5 million views</h2><p>I did the full edit on each one: the story, the pacing, the sound and the graphics.</p></div>
+  <div class="vids"><a class="vid" href="https://www.youtube.com/watch?v=fu6IG13J3vw" target="_blank" rel="noopener" data-id="fu6IG13J3vw"><span class="pic"><img src="fu6IG13J3vw.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>Hiding from the killer</strong><span><b>523K views</b>Fortnite hide and seek<time>11:17</time></span><span class="part">My part: the full edit<u>Watch full video</u></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=O_mLP63oF-Y" target="_blank" rel="noopener" data-id="O_mLP63oF-Y"><span class="pic"><img src="O_mLP63oF-Y.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>From zero to the top of the keyboard map</strong><span><b>497K views</b>Fortnite challenge<time>11:50</time></span><span class="part">My part: the full edit<u>Watch full video</u></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=cHpo2vuJkCs" target="_blank" rel="noopener" data-id="cHpo2vuJkCs"><span class="pic"><img src="cHpo2vuJkCs.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>Building all the way to the moon</strong><span><b>227K views</b>Roblox building<time>14:54</time></span><span class="part">My part: the full edit<u>Watch full video</u></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=t8-cQ_ldXww" target="_blank" rel="noopener" data-id="t8-cQ_ldXww"><span class="pic"><img src="t8-cQ_ldXww.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>First time in the jump map with Ahmed</strong><span><b>131K views</b>Fortnite co-op<time>8:53</time></span><span class="part">My part: the full edit<u>Watch full video</u></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=H2FtPnO4NIg" target="_blank" rel="noopener" data-id="H2FtPnO4NIg"><span class="pic"><img src="H2FtPnO4NIg.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>Jumping for eggs with Ahmed</strong><span><b>91K views</b>Fortnite co-op<time>9:29</time></span><span class="part">My part: the full edit<u>Watch full video</u></span></span></a><a class="vid" href="https://www.youtube.com/watch?v=G65aK4i7BB8" target="_blank" rel="noopener" data-id="G65aK4i7BB8"><span class="pic"><img src="G65aK4i7BB8.webp" alt="" width="960" height="540" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></span><span class="cap"><strong>First try at the egg-breaking map</strong><span><b>55K views</b>Fortnite challenge<time>12:12</time></span><span class="part">My part: the full edit<u>Watch full video</u></span></span></a></div>
+  <div class="ask"><p>Have footage waiting to be edited?</p><a class="k go mag" href="https://wa.me/201067657422?text=Hi%20Mohamed%2C%20I%20saw%20your%20portfolio.%0AMy%20channel%3A%20%0AThe%20video%20I%20need%3A%20" target="_blank" rel="noopener"><span>Message me on WhatsApp</span></a></div>
+</section>
+
+<section class="do" id="skills">
+  <h2>What I do in your edit</h2>
+  <div class="cols" id="cols"><div>
+    <div class="sk"><img class="see" src="s-full.webp" alt="" loading="lazy" width="960" height="540"><h3>Full YouTube videos</h3><p>You send the recordings. I send back a finished video, from the first second to the last.</p></div>
+    <div class="sk"><img class="see" src="s-game.webp" alt="" loading="lazy" width="960" height="540"><h3>Gaming content</h3><p>Face cam and gameplay cut together, with zooms on the thing you are talking about.</p></div>
+    <div class="sk"><img class="see" src="s-pace.webp" alt="" loading="lazy" width="960" height="540"><h3>Story and pacing</h3><p>Dead air comes out and the big moments get room. My full videos cut every two to three seconds on average.</p></div>
+    <div class="sk"><canvas class="see" id="wavy" width="960" height="540" aria-hidden="true"></canvas><h3>Sound design</h3><p>Hits, whooshes and risers placed just before the cut, so you feel it coming.</p></div>
+    <div class="sk"><img class="see" src="s-motion.webp" alt="" loading="lazy" width="960" height="540"><h3>Motion graphics</h3><p>Text, effects and 3D objects built around what you say.</p></div>
+    <div class="sk"><img class="see" src="s-cine.webp" alt="" loading="lazy" width="960" height="540"><h3>Cinematic intros</h3><p>Light, depth and camera moves that open your video like a trailer.</p></div>
+  </div><div class="win" id="win" aria-hidden="true"></div></div>
   <div class="all"><h2>The intro is only the start</h2><p>Send me all your footage and I edit the full video, from the first second to the last.</p>
   <div class="long" aria-hidden="true"><div class="tag"><span>The intro</span><span>Everything after it, edited too</span></div><svg id="long" viewBox="0 0 1200 180" preserveAspectRatio="none"></svg><u></u></div></div>
 </section>
 
 <section class="reel" id="reel" aria-label="Showreel">
-  <div class="film" id="film"><video id="reelv" src="reel.mp4" poster="../reel.jpg" width="1280" height="720" playsinline preload="none"></video><div class="over"><div><h2>Showreel</h2><p>Three edits in 25 seconds.</p></div><button type="button" class="k go" id="reelgo"><span>Play the showreel</span></button></div></div>
+  <div class="film" id="film"><div class="scrn" id="scrn"><video id="reelv" src="reel.mp4" poster="../reel.jpg" width="1280" height="720" playsinline preload="none"></video><button type="button" class="k go mag" id="reelgo" aria-label="Play the showreel"><span><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M1 0h2v1h2v1h2v2h2v4H7v2H5v1H3v1H1z"/></svg></span></button></div><div class="over"><div><h2>Showreel</h2><p>Three edits in 25 seconds, with sound.</p></div></div></div>
 </section>
 
 <section class="how" id="how">
@@ -245,7 +347,7 @@ dialog{width:100vw}.scr{border-radius:0}.un{padding:0 var(--gut)}}
 </section>
 <dialog id="show" aria-labelledby="showt"><div class="scr" id="scr"></div><div class="un"><h3 id="showt"></h3><a id="showy" target="_blank" rel="noopener">Open on YouTube</a><button type="button" class="k" id="shut"><span>Close</span></button></div></dialog>
 </main>
-<footer><span translate="no">Mohamed Kenawy</span><span>Hamode footage used with permission. The short clips here are test edits made on real recordings.</span></footer>
+<footer><span translate="no">Mohamed Kenawy</span><span>Videos and footage belong to their creators. The short clips are my edits of real recordings.</span></footer>
 
 <script>
 {
@@ -257,7 +359,8 @@ const CLIPS = [
 // loudness of each clip, one character per slice: [voice, effects]. Measured from the clips by Scripts/v4_build.py
 const WAVE = {"eggs": ["lphrjtgogsh43umptuuqilzp94i8xqtpb3plpha2gpjdafstqhvzazkuiqqugqxouzpqsrxnjsqssjsorvrampprsqsvhujjsvlxkxvumlvvqznsloqwxlwwymvuakjucvtvfxqusjuquhrodrwfrw", "0065jquzuijehoxztpuqmad34220000000000000000455455865b78bdhhzzymlgc510000000000000016j41000000000000000000000000000000000000000000036bf3100000000000000"], "keys": ["jutyzvvuqqztunpmnsvwq46zuvvwvznnnpsvxq75upqrpoqkqqvxwvlzvxv93axvorvnqxutsrrtwsgqokmqmvxnrzsuttsppqptrukvllsuvvvovywrynulruqlvsqiqmursuxzgsguxxwrtqurxv", "bbaqzma31000000000000007a184888000000005fhd9bbcd6ccba584320000000000254fe300d10d49ca20cb00600000000000000000000004zzznpjca7778766ga7665414554154146777"], "jump": ["qspwsnqqytnzj7sfvof8kxqobvwysrnia419yrnjusqm93uqructoxnshopomuknqpsrrrph945tqqtqnnwhfkvstqvqvxrtqtmtdswqqwtc328xqb42ibnttsngpvwmsvoipzs9diyzyzxyyvp421", "00000000003emnnjga3zsc963kwzd7cjvzzwjkjea895544210000000000000000000000000f10000000000000000000000000000000000000000000000000000000003ea21h9gd7bd64100"]};
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, W = 1280, H = 720, N = 32, M = 18, inks = ['#e6dac5', '#7a5031', '#b99a72', '#15110d', '#d79a4c', '#fff'];
-const hero = document.querySelector('.hero'), stage = $('stage'), fit = stage.firstChild, v = $('v'), still = $('still'), over = $('over'), g = over.getContext('2d'), wc = $('wave'), wg = wc.getContext('2d'), seek = $('seek'), cmp = $('cmp');
+const hero = document.querySelector('.hero'), stage = $('stage'), fit = stage.firstChild, still = $('still'), over = $('over'), g = over.getContext('2d'), wc = $('wave'), wg = wc.getContext('2d'), seek = $('seek'), cmp = $('cmp');
+let v = $('v'), moved = false, late = 0, retuned = 0; const first = v, VS = {}, thrifty = !!navigator.connection?.saveData;
 let cinema = false, clip, edit = calm, mid = null, wipe = 0, held = calm, seen = true, touched = false, want = 0, width = 0, lit = -2, shown = null, flags = [], AC, cut, voice, effects, src = null, zero = 0, off = 0, bad = 0;
 
 const order = Array.from({ length: N * M }, (_, i) => Math.hypot((i % N - N / 2 + .5) / N, ((i / N | 0) - M / 2 + .5) / M) * .95 + Math.random() * .3);
@@ -275,8 +378,9 @@ const head = () => {
 };
 new ResizeObserver(() => { const d = Math.min(2, devicePixelRatio || 1); width = wc.clientWidth; wc.width = width * d; wc.height = wc.clientHeight * d; waves(); head(); }).observe(wc);
 
+const copy = (s, y, x, w) => { const k = (s.videoWidth || s.naturalWidth) / W; if (k) g.drawImage(s, x * k, y * k, w * k, H * k, x, 0, w, H); };
 const split = () => {                                     // comparing holds one frame: its edited half is copied once, then only the edge moves
-  if (mid === null) return; g.clearRect(0, 0, W, H); g.drawImage(v.readyState > 1 ? v : still, 0, H, W, H, 0, 0, W, H);
+  if (mid === null) return; g.clearRect(0, 0, W, H); copy(v.readyState > 1 ? v : still, H, 0, W);
 };
 let ticking = false;
 const tick = () => { head(); follow(); if (!v.paused) requestAnimationFrame(tick); else ticking = false; };
@@ -292,7 +396,7 @@ const say = () => {
 const set = to => {                                       // keep one picture of the old version, switch the video under it, then let the picture fall apart
   const s = v.readyState > 1 ? v : still, was = edit; g.clearRect(0, 0, W, H); const mark = ++wipeId;
   if (!calm && (s === v || still.complete)) {
-    const x = mid === null ? (was ? W : 0) : Math.round(W * mid / 100); if (x) g.drawImage(s, 0, H, x, H, 0, 0, x, H); if (x < W) g.drawImage(s, x, 0, W - x, H, x, 0, W - x, H);
+    const x = mid === null ? (was ? W : 0) : Math.round(W * mid / 100); if (x) copy(s, H, 0, x); if (x < W) copy(s, 0, x, W - x);
     wipe = 1; const t0 = performance.now(), gone = new Uint8Array(N * M), cw = W / N, ch = H / M;
     const step = () => { if (mark !== wipeId) return; const p = (performance.now() - t0) / 640;
       for (let i = 0; i < order.length; i++) { if (gone[i] === 2) continue; const x = i % N * cw, y = (i / N | 0) * ch; if (order[i] < p) { g.clearRect(x, y, cw, ch); gone[i] = 2; } else if (!gone[i] && order[i] < p + .1) { g.fillStyle = inks[i * 7 % inks.length]; g.fillRect(x, y, cw, ch); gone[i] = 1; } }
@@ -302,37 +406,49 @@ const set = to => {                                       // keep one picture of
   mid = null; edit = to; say(); sync();
 };
 let wipeId = 0;
-const press = () => { const b = $('enter'); b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 150); set(mid !== null ? true : !edit); };
+const press = () => { const b = $('enter'); b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 150); if (v.error) v.load(); set(mid !== null || (v.paused && !held) ? true : !edit); };
 const hand = () => { touched = true; press(); };
 const slide = c => { touched = true; wipeId++; wipe = 0; c = Math.max(0, Math.min(100, c)); if (c < 1 || c > 99) { mid = null; edit = c > 50; g.clearRect(0, 0, W, H); } else { const start = mid === null; mid = c; edit = false; if (start) { v.pause(); split(); } } say(); if (mid === null) sync(); };
 
-const sync = () => { if (seen && !held && !cinema && mid === null && !document.hidden) v.play().catch(() => {}); else v.pause(); };
-const names = () => { $('play').firstChild.textContent = v.paused ? 'Play' : 'Pause'; };
+const sync = () => { if (seen && !held && !cinema && mid === null && !document.hidden) v.play().catch(names); else v.pause(); };
+const names = () => { clearTimeout(late); const t = $('play').firstChild; t.textContent = v.paused ? 'Play' : 'Pause'; if (!v.paused && v.readyState < 3) late = setTimeout(() => { if (!v.paused && v.readyState < 3) t.textContent = 'Loading'; }, 500); };
 const goTo = t => { want = t; if (v.readyState) v.currentTime = t; head(); };
+const film = c => VS[c.k] ??= (() => {                     // made once per clip and kept, already standing on its first frame
+  const e = Object.keys(VS).length ? first.cloneNode() : first; e.muted = true; e.style.opacity = 0; if (e !== first) { e.removeAttribute('id'); first.after(e); }
+  e.src = (innerWidth > 1000 && !thrifty ? `../${c.k}.mp4` : `${c.k}-s.mp4`) + '#t=' + c.from; listen(e, c); return e; })();
 const load = i => {
-  clip = CLIPS[i]; want = clip.from; lit = -2; mid = null; wipeId++; wipe = 0; g.clearRect(0, 0, W, H);
-  v.style.opacity = 0; still.src = `../${clip.k}.jpg`; v.src = `../${clip.k}.mp4`; seek.min = clip.from; seek.max = clip.end; seek.value = clip.from;
+  const old = v, back = clip; clip = CLIPS[i]; v = film(clip); if (old !== v) { old.pause(); old.style.opacity = 0; old.removeAttribute('id'); v.id = 'v'; hush(); if (back && old.readyState) old.currentTime = back.from; }
+  want = clip.from; lit = -2; mid = null; wipeId++; wipe = 0; g.clearRect(0, 0, W, H);
+  still.src = `../${clip.k}.jpg`; if (v.readyState && Math.abs(v.currentTime - want) > .05) v.currentTime = want; v.style.opacity = v.readyState > 1 ? 1 : 0; seek.min = clip.from; seek.max = clip.end; seek.value = clip.from;
   [...$('works').children].forEach((b, j) => b.setAttribute('aria-pressed', String(i === j)));
   $('cues').innerHTML = clip.cues.map((c, j) => `<button type="button" id="go-${clip.k}-${j}">${c[0]}</button>`).join(''); flags = [...$('cues').children];
   flags.forEach((f, j) => { f.onclick = () => { touched = true; held = false; goTo(clip.cues[j][1]); if (!edit || mid !== null) set(true); sync(); look(); }; });
-  shown = null; say(); head(); sync();
+  shown = null; say(); head(); sync(); names();
 };
 const look = () => { const b = stage.getBoundingClientRect(); if (b.top < -40) stage.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); };
 $('works').innerHTML = CLIPS.map(c => `<button type="button" id="w-${c.k}"><i style="background-image:url(../${c.k}.jpg)"></i><span>${c.name}</span></button>`).join('');
 [...$('works').children].forEach((b, i) => { b.onclick = () => { touched = true; held = false; if (CLIPS[i] !== clip) load(i); if (!edit) set(true); look(); }; });
 
-v.addEventListener('loadedmetadata', () => { v.currentTime = want; });
-v.addEventListener('seeked', () => { v.style.opacity = 1; head(); split(); });
-v.addEventListener('ended', () => { v.currentTime = clip.from; sync(); });
-v.addEventListener('play', () => { names(); run(); }); v.addEventListener('pause', names);
-v.addEventListener('timeupdate', () => { if (document.activeElement !== seek) seek.value = v.currentTime; });
+function listen(e, c) {
+  const on = (n, f) => { for (const x of n.split(' ')) e.addEventListener(x, () => { if (e === v) f(); }); };
+  e.addEventListener('loadedmetadata', () => { const t = e === v ? want : c.from; if (Math.abs(e.currentTime - t) > .05) e.currentTime = t; });
+  on('loadeddata seeked playing', () => { e.style.opacity = 1; head(); split(); });
+  on('ended', () => { e.currentTime = c.from; sync(); });
+  on('play', () => { names(); run(); }); on('pause waiting playing canplay', names);
+  on('timeupdate', () => { if (document.activeElement !== seek) seek.value = e.currentTime; });
+  on('pause waiting seeking emptied', hush); on('playing seeked', sing);
+  let again = 0; e.addEventListener('error', () => { if (again++ < 2) setTimeout(() => { e.load(); if (e === v) sync(); }, 800 * again); });
+  e.addEventListener('playing', () => { if (!thrifty) setTimeout(warm, 1200); }, { once: true });
+}
+let warmed = false;
+const warm = () => { if (warmed) return; if (v.readyState < 4) return setTimeout(warm, 1000); warmed = true; CLIPS.forEach((c, i) => setTimeout(() => { film(c); if (AC) fetchTrack(c.k); }, i * 700)); };   // the other clips get ready while the first one plays
 seek.addEventListener('input', () => { touched = true; goTo(+seek.value); }); seek.addEventListener('change', () => seek.blur());
 cmp.addEventListener('input', () => slide(+cmp.value));
 $('enter').onclick = hand; $('halves').onclick = () => slide(50); $('play').onclick = () => { held = !v.paused; if (mid !== null) set(true); else sync(); if (!held) look(); };
 // The video itself stays silent, so phones let it stop and start again while scrolling. The sound follows the picture's clock:
 // it stops when the picture stops, starts where the picture is, and is put back if the two ever drift apart.
 const tracks = {}, lag = () => AC.outputLatency || AC.baseLatency || 0;
-const fetchTrack = k => tracks[k] ??= fetch(k + '.m4a').then(r => r.arrayBuffer()).then(b => AC.decodeAudioData(b)).then(b => { tracks[k].buf = b; sing(); }).catch(() => { delete tracks[k]; });
+const fetchTrack = k => tracks[k] ??= fetch(k + '.m4a').then(r => r.arrayBuffer()).then(b => AC.decodeAudioData(b)).then(b => { tracks[k].buf = b; if (k === clip.k) sing(); }).catch(() => { delete tracks[k]; });
 const hush = () => { if (src) { src.stop(); src.disconnect(); src = null; } };
 const sing = () => {
   hush(); if (!AC || v.paused) return; fetchTrack(clip.k); const b = tracks[clip.k]?.buf; if (!b || AC.state !== 'running' || v.paused || v.seeking || v.readyState < 3) return;
@@ -341,7 +457,7 @@ const sing = () => {
 };
 const follow = () => {
   if (!AC || AC.state !== 'running') return; if (v.readyState < 3) return hush(); if (!src) return sing();
-  off += AC.currentTime - zero - lag() - v.currentTime; if (++bad === 12) { if (Math.abs(off / 12) > .06) sing(); else off = bad = 0; }
+  off += AC.currentTime - zero - lag() - v.currentTime; if (++bad === 12) { if (Math.abs(off / 12) > .06 && performance.now() - retuned > 2000) { retuned = performance.now(); sing(); } else off = bad = 0; }
 };
 const wake = () => { if (AC && AC.state !== 'running' && !document.hidden) AC.resume().catch(() => {}); };
 try {                                                     // left channel is the voice, right channel the effects: both go to the middle
@@ -350,17 +466,17 @@ try {                                                     // left channel is the
   for (const x of [voice, effects]) { x.channelCount = 1; x.channelCountMode = 'explicit'; x.connect(AC.destination); }
   voice.gain.value = .9; effects.gain.value = edit ? 1 : 0; cut.connect(voice, 0); cut.connect(effects, 1); AC.onstatechange = () => { if (AC.state === 'running') sing(); };
 } catch { AC = null; }
-for (const e of ['pause', 'waiting', 'seeking', 'emptied']) v.addEventListener(e, hush); for (const e of ['playing', 'seeked']) v.addEventListener(e, sing);
+addEventListener('click', () => sync());                  // any tap may start a film the phone held back
 for (const e of ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown']) addEventListener(e, wake, true); document.addEventListener('visibilitychange', () => { sync(); wake(); });
 let down = null;                                          // on the picture: a tap is ENTER, a drag compares
-stage.addEventListener('pointerdown', e => { down = { x: e.clientX, drag: false }; });
-stage.addEventListener('pointermove', e => { if (!down) return; if (!down.drag && Math.abs(e.clientX - down.x) > 8) { down.drag = true; stage.setPointerCapture(e.pointerId); } if (down.drag) { const b = fit.getBoundingClientRect(); slide((e.clientX - b.left) / b.width * 100); } });
-stage.addEventListener('pointerup', () => { if (down && !down.drag) hand(); down = null; }); stage.addEventListener('pointercancel', () => { down = null; });
+stage.addEventListener('pointerdown', e => { down = { x: e.clientX, drag: false }; moved = false; });
+stage.addEventListener('pointermove', e => { if (!down) return; if (!down.drag && Math.abs(e.clientX - down.x) > 8) { down.drag = moved = true; stage.setPointerCapture(e.pointerId); } if (down.drag) { const b = fit.getBoundingClientRect(); slide((e.clientX - b.left) / b.width * 100); } });
+stage.addEventListener('pointerup', () => { down = null; }); stage.addEventListener('click', () => { if (!moved) hand(); }); stage.addEventListener('pointercancel', () => { down = null; });
 addEventListener('resize', () => { if (mid !== null) say(); });
 addEventListener('keydown', e => { if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || e.key !== 'Enter' || document.activeElement !== document.body || !seen) return; e.preventDefault(); hand(); });
 new IntersectionObserver(e => { seen = e[e.length - 1].isIntersecting; sync(); }, { threshold: .35 }).observe(stage);
 load(0); names();
-if (!calm) { let t; const auto = ms => { clearTimeout(t); t = setTimeout(() => { if (!touched && seen && !edit && mid === null) press(); }, ms); }; auto(5200); v.addEventListener('playing', () => auto(3000), { once: true }); }   // nobody pressed: the key goes down once by itself
+if (!calm) { let t; const auto = ms => { clearTimeout(t); t = setTimeout(() => { if (!touched && seen && !edit && mid === null) press(); }, ms); }; v.addEventListener('playing', () => auto(3000), { once: true }); }   // nobody pressed: the key goes down once by itself
 
 const rv = $('reelv'); $('reelgo').onclick = () => rv.play();
 rv.addEventListener('play', () => { $('film').classList.add('on'); rv.controls = true; });
@@ -442,6 +558,74 @@ for (const a of document.querySelectorAll('.vid')) a.addEventListener('click', e
 const shut = () => { scr.replaceChildren(); morph(scr, from1, () => show.close(), () => {}); };
 $('shut').onclick = shut; show.addEventListener('cancel', e => { e.preventDefault(); shut(); }); show.addEventListener('click', e => { if (e.target === show) shut(); });
 show.addEventListener('close', () => { scr.replaceChildren(); cinema = false; sync(); });
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js" integrity="sha384-xb96EMJeax+NLXMC88ZBa1xAeAW+kn+horHh/zFlbMLG2UPWhMJJSlv7fi57hS+Q" crossorigin="anonymous"></script>
+<script>
+{
+const $ = i => document.getElementById(i), all = (s, e = document) => [...e.querySelectorAll(s)], calm = matchMedia('(prefers-reduced-motion:reduce)').matches, mouse = matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+// where you are: the line under the bar is the playhead of the page
+const gone = () => { const m = document.documentElement.scrollHeight - innerHeight; $('gone').style.transform = `scaleX(${m > 0 ? Math.min(1, scrollY / m) : 0})`; }; addEventListener('scroll', gone, { passive: true }); gone();
+const links = all('#top a:not(.k)'), spot = new IntersectionObserver(es => { for (const e of es) { const a = links.find(l => l.hash === '#' + e.target.id); if (a) e.isIntersecting ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); } }, { rootMargin: '-45% 0px -54% 0px' });
+links.forEach(l => spot.observe(document.querySelector(l.hash)));
+
+// the keys that lead to a message lean toward the pointer; the play key on a video follows it, and so does a warm light
+if (mouse && !calm) {
+  for (const k of all('.mag')) { k.addEventListener('pointermove', e => { const b = k.getBoundingClientRect(); k.style.translate = `${Math.max(-10, Math.min(10, (e.clientX - b.x - b.width / 2) * .2))}px ${Math.max(-7, Math.min(7, (e.clientY - b.y - b.height / 2) * .25))}px`; }); k.addEventListener('pointerleave', () => { k.style.translate = ''; }); }
+  for (const c of all('.pic')) { const p = c.querySelector('.pl');
+    c.addEventListener('pointermove', e => { const b = c.getBoundingClientRect(), x = e.clientX - b.x, y = e.clientY - b.y, w = p.offsetWidth, h = p.offsetHeight; c.style.setProperty('--x', x + 'px'); c.style.setProperty('--y', y + 'px');
+      c.style.setProperty('--px', Math.max(10, Math.min(b.width - w - 10, x - w / 2)) - p.offsetLeft + 'px'); c.style.setProperty('--py', Math.max(10, Math.min(b.height - h - 14, y - h / 2)) - p.offsetTop + 'px'); });
+    c.addEventListener('pointerleave', () => { c.style.removeProperty('--px'); c.style.removeProperty('--py'); }); }
+}
+
+// sound design, drawn from the real voice and effects of the first clip
+{ const c = $('wavy'), x = c.getContext('2d'), r = ["lphrjtgogsh43umptuuqilzp94i8xqtpb3plpha2gpjdafstqhvzazkuiqqugqxouzpqsrxnjsqssjsorvrampprsqsvhujjsvlxkxvumlvvqznsloqwxlwwymvuakjucvtvfxqusjuquhrodrwfrw", "0065jquzuijehoxztpuqmad34220000000000000000455455865b78bdhhzzymlgc510000000000000016j41000000000000000000000000000000000000000000036bf3100000000000000"]; x.fillStyle = '#1a140f'; x.fillRect(0, 0, 960, 540); r.forEach((row, l) => { x.fillStyle = l ? '#e3a352' : '#dccbaa'; const n = 75, u = 880 / n; for (let i = 0; i < n; i++) { const a = Math.max(3, parseInt(row[i], 36) / 35 * 112); x.fillRect(40 + i * u, (l ? 400 : 145) - a, u * .6, a * 2); } }); }
+
+// what I do: on a wide screen the pictures move into one window and the line you read picks the picture
+const rows = all('.sk'), win = $('win'), wide = matchMedia('(min-width:1001px)');
+if ('IntersectionObserver' in window) {
+  $('cols').classList.add('on'); const pics = rows.map(r => { const s = r.querySelector('.see'); let c; if (s.tagName === 'CANVAS') { c = document.createElement('canvas'); c.width = 960; c.height = 540; c.getContext('2d').drawImage(s, 0, 0); } else { c = new Image(); c.alt = ''; c.loading = 'lazy'; c.src = s.getAttribute('src'); } c.className = 'see'; win.append(c); return c; });
+  let now = -1; const pick = i => { if (i === now) return; pics.forEach((p, j) => { p.classList.toggle('was', j === now); p.classList.toggle('now', j === i); }); rows.forEach((r, j) => r.classList.toggle('now', j === i)); now = i; }; pick(0);
+  const eye = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting && wide.matches) pick(rows.indexOf(e.target)); }, { rootMargin: '-50% 0px -49% 0px' }); rows.forEach(r => eye.observe(r));
+}
+
+// the showreel: the black bars open when it plays and close again when it ends
+const rv = $('reelv'), film = $('film'); rv.addEventListener('ended', () => { if (document.fullscreenElement) document.exitFullscreen?.(); rv.controls = false; film.classList.remove('on'); rv.load(); });
+
+// everything that follows the scroll. Without the library, or with reduced motion, the page is simply complete and still
+if (!calm && window.gsap && window.ScrollTrigger) {
+  gsap.registerPlugin(ScrollTrigger); if (window.SplitText) gsap.registerPlugin(SplitText); ScrollTrigger.config({ ignoreMobileResize: true });
+  const craft = $('craft'), shots = all('.shot'), blade = $('blade'); craft.classList.add('live');
+  const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: craft.querySelector('.track'), start: 'top top', end: 'bottom bottom', scrub: .35 } });
+  const L = 'inset(0% 100% 0% 0%)', R = 'inset(0% 0% 0% 100%)', O = 'inset(0% 0% 0% 0%)';
+  shots.forEach((s, i) => { const ed = s.querySelector('.ed'), cap = s.querySelector('figcaption'), at = i * 2.9;
+    gsap.set(ed, { clipPath: L }); gsap.set(cap, { autoAlpha: 0, y: 40 });
+    if (i) { gsap.set(s, { clipPath: R }); tl.to(s, { clipPath: O, duration: .7 }, at - .7).fromTo(blade, { xPercent: 100 }, { xPercent: 0, duration: .7, immediateRender: false }, at - .7); }
+    tl.fromTo(s.querySelectorAll('.two img'), { scale: 1.1 }, { scale: 1, duration: 2.2, ease: 'none' }, Math.max(0, at - .7))
+      .to(ed, { clipPath: O, duration: 1.25 }, at + .2).fromTo(blade, { xPercent: 0 }, { xPercent: 100, duration: 1.25, immediateRender: false }, at + .2)
+      .to(cap, { autoAlpha: 1, y: 0, duration: .45, ease: 'power2.out' }, at + .45);
+    if (i < 2) tl.to(cap, { autoAlpha: 0, duration: .25 }, at + 2.15); });
+  tl.to({}, { duration: .5 });
+
+  gsap.to('#stage .fit', { scale: 1.1, transformOrigin: '50% 30%', ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+
+  // pictures are uncovered from the left, the way the cut line moves
+  const cut = (el, img, d) => gsap.timeline({ scrollTrigger: { trigger: el, start: 'top 86%', once: true }, delay: d }).fromTo(el, { clipPath: L }, { clipPath: O, duration: .95, ease: 'power3.inOut', clearProps: 'clipPath' }).fromTo(img, { scale: 1.22 }, { scale: 1, duration: 1.3, ease: 'power3.out', clearProps: 'transform' }, .1);
+  all('.vid').forEach((v, i) => { const d = innerWidth > 1000 ? [0, .12, .2, 0, .12, .24][i] : 0; cut(v.querySelector('.pic'), v.querySelector('img'), d); gsap.from(v.querySelector('.cap'), { autoAlpha: 0, y: 18, duration: .6, delay: d + .45, ease: 'power2.out', scrollTrigger: { trigger: v, start: 'top 86%', once: true } }); });
+  all('.how li').forEach(l => { const im = l.querySelector('img'), w = document.createElement('div'); w.className = 'vel'; im.before(w); w.append(im); w.style.borderRadius = '6px'; cut(w, im, 0); gsap.from(l.querySelector('div:not(.vel)').children, { autoAlpha: 0, y: 24, stagger: .09, duration: .6, ease: 'power2.out', scrollTrigger: { trigger: l, start: 'top 78%', once: true } }); });
+  gsap.from('#call > *', { autoAlpha: 0, y: 30, stagger: .08, duration: .6, ease: 'power2.out', clearProps: 'all', scrollTrigger: { trigger: '#call', start: 'top 88%', once: true } });
+
+  // the film grows into the whole screen
+  gsap.fromTo('#scrn', { clipPath: innerWidth > 1000 ? 'inset(14% 17% 14% 17% round 10px)' : 'inset(6% 7% 6% 7% round 8px)' }, { clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'none', scrollTrigger: { trigger: '#scrn', start: 'top 85%', end: 'top 12%', scrub: .3 } });
+  gsap.fromTo(rv, { scale: 1.18 }, { scale: 1, ease: 'none', clearProps: 'transform', scrollTrigger: { trigger: '#scrn', start: 'top 85%', end: 'top 12%', scrub: .3 } });
+
+  // headlines rise line by line out of their own baseline
+  const heads = () => { if (!window.SplitText) return; for (const h of all('.craft .open h2,.lead h2,.do>h2,.all h2,.film h2,.how>h2,.end h2,.ask p')) SplitText.create(h, { type: 'lines', mask: 'lines', linesClass: 'line', autoSplit: true, onSplit: s => gsap.from(s.lines, { yPercent: 115, duration: .85, stagger: .09, ease: 'expo.out', scrollTrigger: { trigger: h, start: 'top 88%', once: true } }) }); };
+  document.fonts.ready.then(() => { heads(); ScrollTrigger.refresh(); });
+}
 }
 </script>
 </body>
